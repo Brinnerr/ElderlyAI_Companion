@@ -1,0 +1,2477 @@
+Year,Planning and Service Area,County,Key Characteristics Category,Number of Persons Age 60 and Over 
+2014,1,Del Norte,Lives Alone,1635
+2014,1,Del Norte,Low Income,1060
+2014,1,Del Norte,Minority,953
+2014,1,Del Norte,Non-English Speaking,40
+2014,1,Del Norte,Non-Minority,5511
+2014,1,Del Norte,Rural,2523
+2014,1,Humboldt,Lives Alone,7020
+2014,1,Humboldt,Low Income,3290
+2014,1,Humboldt,Minority,3485
+2014,1,Humboldt,Non-English Speaking,195
+2014,1,Humboldt,Non-Minority,28919
+2014,1,Humboldt,Rural,9202
+2014,2,Lassen,Lives Alone,1100
+2014,2,Lassen,Low Income,805
+2014,2,Lassen,Minority,841
+2014,2,Lassen,Non-English Speaking,0
+2014,2,Lassen,Non-Minority,5531
+2014,2,Lassen,Rural,3634
+2014,2,Modoc,Lives Alone,680
+2014,2,Modoc,Low Income,410
+2014,2,Modoc,Minority,273
+2014,2,Modoc,Non-English Speaking,15
+2014,2,Modoc,Non-Minority,2772
+2014,2,Modoc,Rural,2075
+2014,2,Shasta,Lives Alone,10105
+2014,2,Shasta,Low Income,5565
+2014,2,Shasta,Minority,4900
+2014,2,Shasta,Non-English Speaking,300
+2014,2,Shasta,Non-Minority,43982
+2014,2,Shasta,Rural,14975
+2014,2,Siskiyou,Lives Alone,3420
+2014,2,Siskiyou,Low Income,2115
+2014,2,Siskiyou,Minority,1701
+2014,2,Siskiyou,Non-English Speaking,45
+2014,2,Siskiyou,Non-Minority,12759
+2014,2,Siskiyou,Rural,8733
+2014,2,Trinity,Lives Alone,920
+2014,2,Trinity,Low Income,500
+2014,2,Trinity,Minority,581
+2014,2,Trinity,Non-English Speaking,0
+2014,2,Trinity,Non-Minority,4115
+2014,2,Trinity,Rural,4065
+2014,3,Butte,Lives Alone,12640
+2014,3,Butte,Low Income,5915
+2014,3,Butte,Minority,6741
+2014,3,Butte,Non-English Speaking,760
+2014,3,Butte,Non-Minority,47087
+2014,3,Butte,Rural,10927
+2014,3,Colusa,Lives Alone,960
+2014,3,Colusa,Low Income,535
+2014,3,Colusa,Minority,1409
+2014,3,Colusa,Non-English Speaking,225
+2014,3,Colusa,Non-Minority,2853
+2014,3,Colusa,Rural,1435
+2014,3,Glenn,Lives Alone,1210
+2014,3,Glenn,Low Income,955
+2014,3,Glenn,Minority,1306
+2014,3,Glenn,Non-English Speaking,205
+2014,3,Glenn,Non-Minority,4756
+2014,3,Glenn,Rural,2329
+2014,3,Plumas,Lives Alone,1425
+2014,3,Plumas,Low Income,560
+2014,3,Plumas,Minority,507
+2014,3,Plumas,Non-English Speaking,15
+2014,3,Plumas,Non-Minority,6501
+2014,3,Plumas,Rural,4931
+2014,3,Tehama,Lives Alone,3455
+2014,3,Tehama,Low Income,2130
+2014,3,Tehama,Minority,2046
+2014,3,Tehama,Non-English Speaking,245
+2014,3,Tehama,Non-Minority,13973
+2014,3,Tehama,Rural,8364
+2014,4,Nevada,Lives Alone,5475
+2014,4,Nevada,Low Income,2550
+2014,4,Nevada,Minority,2211
+2014,4,Nevada,Non-English Speaking,35
+2014,4,Nevada,Non-Minority,30104
+2014,4,Nevada,Rural,11707
+2014,4,Placer,Lives Alone,16035
+2014,4,Placer,Low Income,6785
+2014,4,Placer,Minority,13610
+2014,4,Placer,Non-English Speaking,620
+2014,4,Placer,Non-Minority,72882
+2014,4,Placer,Rural,12428
+2014,4,Sacramento,Lives Alone,56835
+2014,4,Sacramento,Low Income,28320
+2014,4,Sacramento,Minority,97325
+2014,4,Sacramento,Non-English Speaking,10115
+2014,4,Sacramento,Non-Minority,175883
+2014,4,Sacramento,Rural,6251
+2014,4,Sierra,Lives Alone,170
+2014,4,Sierra,Low Income,50
+2014,4,Sierra,Minority,79
+2014,4,Sierra,Non-English Speaking,20
+2014,4,Sierra,Non-Minority,1078
+2014,4,Sierra,Rural,1020
+2014,4,Sutter,Lives Alone,3725
+2014,4,Sutter,Low Income,2320
+2014,4,Sutter,Minority,6304
+2014,4,Sutter,Non-English Speaking,790
+2014,4,Sutter,Non-Minority,12974
+2014,4,Sutter,Rural,2905
+2014,4,Yolo,Lives Alone,6920
+2014,4,Yolo,Low Income,3475
+2014,4,Yolo,Minority,11016
+2014,4,Yolo,Non-English Speaking,1470
+2014,4,Yolo,Non-Minority,24467
+2014,4,Yolo,Rural,3110
+2014,4,Yuba,Lives Alone,2350
+2014,4,Yuba,Low Income,1660
+2014,4,Yuba,Minority,2964
+2014,4,Yuba,Non-English Speaking,280
+2014,4,Yuba,Non-Minority,10187
+2014,4,Yuba,Rural,4215
+2014,5,Marin,Lives Alone,16595
+2014,5,Marin,Low Income,4595
+2014,5,Marin,Minority,8984
+2014,5,Marin,Non-English Speaking,540
+2014,5,Marin,Non-Minority,60603
+2014,5,Marin,Rural,5180
+2014,6,San Francisco,Lives Alone,44135
+2014,6,San Francisco,Low Income,28675
+2014,6,San Francisco,Minority,105149
+2014,6,San Francisco,Non-English Speaking,20910
+2014,6,San Francisco,Non-Minority,68200
+2014,6,San Francisco,Rural,0
+2014,7,Contra Costa,Lives Alone,41805
+2014,7,Contra Costa,Low Income,17520
+2014,7,Contra Costa,Minority,80569
+2014,7,Contra Costa,Non-English Speaking,5005
+2014,7,Contra Costa,Non-Minority,147909
+2014,7,Contra Costa,Rural,1769
+2014,8,San Mateo,Lives Alone,29465
+2014,8,San Mateo,Low Income,11970
+2014,8,San Mateo,Minority,70841
+2014,8,San Mateo,Non-English Speaking,4955
+2014,8,San Mateo,Non-Minority,87517
+2014,8,San Mateo,Rural,3580
+2014,9,Alameda,Lives Alone,58025
+2014,9,Alameda,Low Income,31070
+2014,9,Alameda,Minority,157767
+2014,9,Alameda,Non-English Speaking,14970
+2014,9,Alameda,Non-Minority,137806
+2014,9,Alameda,Rural,1320
+2014,10,Santa Clara,Lives Alone,53190
+2014,10,Santa Clara,Low Income,30180
+2014,10,Santa Clara,Minority,165690
+2014,10,Santa Clara,Non-English Speaking,16290
+2014,10,Santa Clara,Non-Minority,168308
+2014,10,Santa Clara,Rural,4347
+2014,11,San Joaquin,Lives Alone,21715
+2014,11,San Joaquin,Low Income,14345
+2014,11,San Joaquin,Minority,55682
+2014,11,San Joaquin,Non-English Speaking,5650
+2014,11,San Joaquin,Non-Minority,67838
+2014,11,San Joaquin,Rural,11455
+2014,12,Alpine,Lives Alone,50
+2014,12,Alpine,Low Income,*
+2014,12,Alpine,Minority,51
+2014,12,Alpine,Non-English Speaking,0
+2014,12,Alpine,Non-Minority,305
+2014,12,Alpine,Rural,276
+2014,12,Amador,Lives Alone,2090
+2014,12,Amador,Low Income,895
+2014,12,Amador,Minority,1333
+2014,12,Amador,Non-English Speaking,0
+2014,12,Amador,Non-Minority,11411
+2014,12,Amador,Rural,7670
+2014,12,Calaveras,Lives Alone,2855
+2014,12,Calaveras,Low Income,1500
+2014,12,Calaveras,Minority,1609
+2014,12,Calaveras,Non-English Speaking,40
+2014,12,Calaveras,Non-Minority,14067
+2014,12,Calaveras,Rural,11030
+2014,12,Mariposa,Lives Alone,1130
+2014,12,Mariposa,Low Income,515
+2014,12,Mariposa,Minority,677
+2014,12,Mariposa,Non-English Speaking,*
+2014,12,Mariposa,Non-Minority,5561
+2014,12,Mariposa,Rural,5411
+2014,12,Tuolumne,Lives Alone,3825
+2014,12,Tuolumne,Low Income,1495
+2014,12,Tuolumne,Minority,1680
+2014,12,Tuolumne,Non-English Speaking,25
+2014,12,Tuolumne,Non-Minority,16081
+2014,12,Tuolumne,Rural,7537
+2014,13,San Benito,Lives Alone,1490
+2014,13,San Benito,Low Income,980
+2014,13,San Benito,Minority,4621
+2014,13,San Benito,Non-English Speaking,605
+2014,13,San Benito,Non-Minority,5191
+2014,13,San Benito,Rural,2576
+2014,13,Santa Cruz,Lives Alone,11515
+2014,13,Santa Cruz,Low Income,5590
+2014,13,Santa Cruz,Minority,11979
+2014,13,Santa Cruz,Non-English Speaking,1955
+2014,13,Santa Cruz,Non-Minority,44145
+2014,13,Santa Cruz,Rural,7012
+2014,14,Fresno,Lives Alone,29230
+2014,14,Fresno,Low Income,22340
+2014,14,Fresno,Minority,72605
+2014,14,Fresno,Non-English Speaking,10135
+2014,14,Fresno,Non-Minority,86699
+2014,14,Fresno,Rural,18289
+2014,14,Madera,Lives Alone,4085
+2014,14,Madera,Low Income,3420
+2014,14,Madera,Minority,10251
+2014,14,Madera,Non-English Speaking,1640
+2014,14,Madera,Non-Minority,18578
+2014,14,Madera,Rural,11935
+2014,15,Kings,Lives Alone,3190
+2014,15,Kings,Low Income,2490
+2014,15,Kings,Minority,9715
+2014,15,Kings,Non-English Speaking,935
+2014,15,Kings,Non-Minority,11854
+2014,15,Kings,Rural,2645
+2014,15,Tulare,Lives Alone,11630
+2014,15,Tulare,Low Income,11060
+2014,15,Tulare,Minority,30717
+2014,15,Tulare,Non-English Speaking,4570
+2014,15,Tulare,Non-Minority,40905
+2014,15,Tulare,Rural,12008
+2014,16,Inyo,Lives Alone,1510
+2014,16,Inyo,Low Income,560
+2014,16,Inyo,Minority,881
+2014,16,Inyo,Non-English Speaking,60
+2014,16,Inyo,Non-Minority,4617
+2014,16,Inyo,Rural,2454
+2014,16,Mono,Lives Alone,495
+2014,16,Mono,Low Income,190
+2014,16,Mono,Minority,271
+2014,16,Mono,Non-English Speaking,*
+2014,16,Mono,Non-Minority,2476
+2014,16,Mono,Rural,1415
+2014,17,San Luis Obispo,Lives Alone,12850
+2014,17,San Luis Obispo,Low Income,4915
+2014,17,San Luis Obispo,Minority,9670
+2014,17,San Luis Obispo,Non-English Speaking,535
+2014,17,San Luis Obispo,Non-Minority,58422
+2014,17,San Luis Obispo,Rural,10669
+2014,17,Santa Barbara,Lives Alone,17755
+2014,17,Santa Barbara,Low Income,7815
+2014,17,Santa Barbara,Minority,24113
+2014,17,Santa Barbara,Non-English Speaking,2965
+2014,17,Santa Barbara,Non-Minority,59814
+2014,17,Santa Barbara,Rural,5447
+2014,18,Ventura,Lives Alone,28305
+2014,18,Ventura,Low Income,14690
+2014,18,Ventura,Minority,52881
+2014,18,Ventura,Non-English Speaking,7535
+2014,18,Ventura,Non-Minority,112669
+2014,18,Ventura,Rural,5252
+2014,19,Los Angeles County,Lives Alone,183580
+2014,19,Los Angeles County,Low Income,138420
+2014,19,Los Angeles County,Minority,677944
+2014,19,Los Angeles County,Non-English Speaking,95145
+2014,19,Los Angeles County,Non-Minority,441079
+2014,19,Los Angeles County,Rural,10719
+2014,20,San Bernardino,Lives Alone,51540
+2014,20,San Bernardino,Low Income,42365
+2014,20,San Bernardino,Minority,159786
+2014,20,San Bernardino,Non-English Speaking,14850
+2014,20,San Bernardino,Non-Minority,177284
+2014,20,San Bernardino,Rural,21182
+2014,21,Riverside,Lives Alone,75330
+2014,21,Riverside,Low Income,46730
+2014,21,Riverside,Minority,152789
+2014,21,Riverside,Non-English Speaking,14800
+2014,21,Riverside,Non-Minority,265018
+2014,21,Riverside,Rural,21442
+2014,22,Orange,Lives Alone,99855
+2014,22,Orange,Low Income,53410
+2014,22,Orange,Minority,226634
+2014,22,Orange,Non-English Speaking,25940
+2014,22,Orange,Non-Minority,360606
+2014,22,Orange,Rural,827
+2014,23,San Diego,Lives Alone,108285
+2014,23,San Diego,Low Income,61035
+2014,23,San Diego,Minority,206958
+2014,23,San Diego,Non-English Speaking,21045
+2014,23,San Diego,Non-Minority,382082
+2014,23,San Diego,Rural,22757
+2014,24,Imperial,Lives Alone,4735
+2014,24,Imperial,Low Income,6625
+2014,24,Imperial,Minority,23810
+2014,24,Imperial,Non-English Speaking,6540
+2014,24,Imperial,Non-Minority,8277
+2014,24,Imperial,Rural,4789
+2014,25,Los Angeles City,Lives Alone,136025
+2014,25,Los Angeles City,Low Income,115525
+2014,25,Los Angeles City,Minority,388962
+2014,25,Los Angeles City,Non-English Speaking,63505
+2014,25,Los Angeles City,Non-Minority,270358
+2014,25,Los Angeles City,Rural,723
+2014,26,Lake,Lives Alone,4250
+2014,26,Lake,Low Income,2845
+2014,26,Lake,Minority,2576
+2014,26,Lake,Non-English Speaking,100
+2014,26,Lake,Non-Minority,16432
+2014,26,Lake,Rural,6066
+2014,26,Mendocino,Lives Alone,5095
+2014,26,Mendocino,Low Income,3135
+2014,26,Mendocino,Minority,3278
+2014,26,Mendocino,Non-English Speaking,230
+2014,26,Mendocino,Non-Minority,21022
+2014,26,Mendocino,Rural,11133
+2014,27,Sonoma,Lives Alone,26675
+2014,27,Sonoma,Low Income,9925
+2014,27,Sonoma,Minority,17674
+2014,27,Sonoma,Non-English Speaking,1510
+2014,27,Sonoma,Non-Minority,100354
+2014,27,Sonoma,Rural,17953
+2014,28,Napa,Lives Alone,6820
+2014,28,Napa,Low Income,3095
+2014,28,Napa,Minority,7190
+2014,28,Napa,Non-English Speaking,710
+2014,28,Napa,Non-Minority,25785
+2014,28,Napa,Rural,5223
+2014,28,Solano,Lives Alone,14700
+2014,28,Solano,Low Income,6575
+2014,28,Solano,Minority,39349
+2014,28,Solano,Non-English Speaking,1495
+2014,28,Solano,Non-Minority,47444
+2014,28,Solano,Rural,3719
+2014,29,El Dorado,Lives Alone,7375
+2014,29,El Dorado,Low Income,2735
+2014,29,El Dorado,Minority,5317
+2014,29,El Dorado,Non-English Speaking,125
+2014,29,El Dorado,Non-Minority,42748
+2014,29,El Dorado,Rural,16600
+2014,30,Stanislaus,Lives Alone,17100
+2014,30,Stanislaus,Low Income,11960
+2014,30,Stanislaus,Minority,29891
+2014,30,Stanislaus,Non-English Speaking,4680
+2014,30,Stanislaus,Non-Minority,63932
+2014,30,Stanislaus,Rural,8100
+2014,31,Merced,Lives Alone,6135
+2014,31,Merced,Low Income,6305
+2014,31,Merced,Minority,18519
+2014,31,Merced,Non-English Speaking,3350
+2014,31,Merced,Non-Minority,22347
+2014,31,Merced,Rural,5905
+2014,32,Monterey,Lives Alone,13450
+2014,32,Monterey,Low Income,7250
+2014,32,Monterey,Minority,31350
+2014,32,Monterey,Non-English Speaking,4790
+2014,32,Monterey,Non-Minority,42655
+2014,32,Monterey,Rural,10445
+2014,33,Kern,Lives Alone,23190
+2014,33,Kern,Low Income,18615
+2014,33,Kern,Minority,51961
+2014,33,Kern,Non-English Speaking,7320
+2014,33,Kern,Non-Minority,86415
+2014,33,Kern,Rural,17295
+2015,1,Del Norte,Lives Alone,1585
+2015,1,Del Norte,Low Income,1065
+2015,1,Del Norte,Minority,1235
+2015,1,Del Norte,Non-English Speaking,30
+2015,1,Del Norte,Non-Minority,5634
+2015,1,Del Norte,Rural,2523
+2015,1,Humboldt,Lives Alone,7090
+2015,1,Humboldt,Low Income,3525
+2015,1,Humboldt,Minority,4080
+2015,1,Humboldt,Non-English Speaking,290
+2015,1,Humboldt,Non-Minority,29499
+2015,1,Humboldt,Rural,9202
+2015,2,Lassen,Lives Alone,1260
+2015,2,Lassen,Low Income,755
+2015,2,Lassen,Minority,1120
+2015,2,Lassen,Non-English Speaking,*
+2015,2,Lassen,Non-Minority,5869
+2015,2,Lassen,Rural,3634
+2015,2,Modoc,Lives Alone,810
+2015,2,Modoc,Low Income,410
+2015,2,Modoc,Minority,382
+2015,2,Modoc,Non-English Speaking,15
+2015,2,Modoc,Non-Minority,2614
+2015,2,Modoc,Rural,2075
+2015,2,Shasta,Lives Alone,10410
+2015,2,Shasta,Low Income,5650
+2015,2,Shasta,Minority,5160
+2015,2,Shasta,Non-English Speaking,210
+2015,2,Shasta,Non-Minority,44504
+2015,2,Shasta,Rural,14975
+2015,2,Siskiyou,Lives Alone,3365
+2015,2,Siskiyou,Low Income,2170
+2015,2,Siskiyou,Minority,2033
+2015,2,Siskiyou,Non-English Speaking,35
+2015,2,Siskiyou,Non-Minority,13253
+2015,2,Siskiyou,Rural,8733
+2015,2,Trinity,Lives Alone,890
+2015,2,Trinity,Low Income,520
+2015,2,Trinity,Minority,613
+2015,2,Trinity,Non-English Speaking,0
+2015,2,Trinity,Non-Minority,4427
+2015,2,Trinity,Rural,4065
+2015,3,Butte,Lives Alone,12985
+2015,3,Butte,Low Income,6115
+2015,3,Butte,Minority,7384
+2015,3,Butte,Non-English Speaking,665
+2015,3,Butte,Non-Minority,50590
+2015,3,Butte,Rural,10927
+2015,3,Colusa,Lives Alone,880
+2015,3,Colusa,Low Income,450
+2015,3,Colusa,Minority,1731
+2015,3,Colusa,Non-English Speaking,310
+2015,3,Colusa,Non-Minority,2816
+2015,3,Colusa,Rural,1435
+2015,3,Glenn,Lives Alone,1265
+2015,3,Glenn,Low Income,1160
+2015,3,Glenn,Minority,1571
+2015,3,Glenn,Non-English Speaking,260
+2015,3,Glenn,Non-Minority,4908
+2015,3,Glenn,Rural,2329
+2015,3,Plumas,Lives Alone,1390
+2015,3,Plumas,Low Income,650
+2015,3,Plumas,Minority,639
+2015,3,Plumas,Non-English Speaking,30
+2015,3,Plumas,Non-Minority,6588
+2015,3,Plumas,Rural,4931
+2015,3,Tehama,Lives Alone,3310
+2015,3,Tehama,Low Income,2205
+2015,3,Tehama,Minority,2425
+2015,3,Tehama,Non-English Speaking,240
+2015,3,Tehama,Non-Minority,14188
+2015,3,Tehama,Rural,8364
+2015,4,Nevada,Lives Alone,6120
+2015,4,Nevada,Low Income,2885
+2015,4,Nevada,Minority,2498
+2015,4,Nevada,Non-English Speaking,110
+2015,4,Nevada,Non-Minority,31383
+2015,4,Nevada,Rural,11707
+2015,4,Placer,Lives Alone,16655
+2015,4,Placer,Low Income,7230
+2015,4,Placer,Minority,13348
+2015,4,Placer,Non-English Speaking,635
+2015,4,Placer,Non-Minority,80222
+2015,4,Placer,Rural,12428
+2015,4,Sacramento,Lives Alone,58445
+2015,4,Sacramento,Low Income,30415
+2015,4,Sacramento,Minority,104150
+2015,4,Sacramento,Non-English Speaking,10615
+2015,4,Sacramento,Non-Minority,181444
+2015,4,Sacramento,Rural,6251
+2015,4,Sierra,Lives Alone,190
+2015,4,Sierra,Low Income,55
+2015,4,Sierra,Minority,125
+2015,4,Sierra,Non-English Speaking,*
+2015,4,Sierra,Non-Minority,1198
+2015,4,Sierra,Rural,1020
+2015,4,Sutter,Lives Alone,3765
+2015,4,Sutter,Low Income,2825
+2015,4,Sutter,Minority,6950
+2015,4,Sutter,Non-English Speaking,990
+2015,4,Sutter,Non-Minority,12967
+2015,4,Sutter,Rural,2905
+2015,4,Yolo,Lives Alone,7325
+2015,4,Yolo,Low Income,4170
+2015,4,Yolo,Minority,11771
+2015,4,Yolo,Non-English Speaking,1805
+2015,4,Yolo,Non-Minority,25163
+2015,4,Yolo,Rural,3110
+2015,4,Yuba,Lives Alone,2380
+2015,4,Yuba,Low Income,1800
+2015,4,Yuba,Minority,3565
+2015,4,Yuba,Non-English Speaking,275
+2015,4,Yuba,Non-Minority,9950
+2015,4,Yuba,Rural,4215
+2015,5,Marin,Lives Alone,17325
+2015,5,Marin,Low Income,5040
+2015,5,Marin,Minority,9695
+2015,5,Marin,Non-English Speaking,460
+2015,5,Marin,Non-Minority,64153
+2015,5,Marin,Rural,5180
+2015,6,San Francisco,Lives Alone,45430
+2015,6,San Francisco,Low Income,31075
+2015,6,San Francisco,Minority,113475
+2015,6,San Francisco,Non-English Speaking,21155
+2015,6,San Francisco,Non-Minority,72750
+2015,6,San Francisco,Rural,0
+2015,7,Contra Costa,Lives Alone,43510
+2015,7,Contra Costa,Low Income,18150
+2015,7,Contra Costa,Minority,88243
+2015,7,Contra Costa,Non-English Speaking,5430
+2015,7,Contra Costa,Non-Minority,152953
+2015,7,Contra Costa,Rural,1769
+2015,8,San Mateo,Lives Alone,30255
+2015,8,San Mateo,Low Income,12270
+2015,8,San Mateo,Minority,75451
+2015,8,San Mateo,Non-English Speaking,5350
+2015,8,San Mateo,Non-Minority,96212
+2015,8,San Mateo,Rural,3580
+2015,9,Alameda,Lives Alone,60090
+2015,9,Alameda,Low Income,32430
+2015,9,Alameda,Minority,168364
+2015,9,Alameda,Non-English Speaking,15270
+2015,9,Alameda,Non-Minority,150618
+2015,9,Alameda,Rural,1320
+2015,10,Santa Clara,Lives Alone,54090
+2015,10,Santa Clara,Low Income,32960
+2015,10,Santa Clara,Minority,178104
+2015,10,Santa Clara,Non-English Speaking,16930
+2015,10,Santa Clara,Non-Minority,183462
+2015,10,Santa Clara,Rural,4347
+2015,11,San Joaquin,Lives Alone,21445
+2015,11,San Joaquin,Low Income,15315
+2015,11,San Joaquin,Minority,58594
+2015,11,San Joaquin,Non-English Speaking,5970
+2015,11,San Joaquin,Non-Minority,68997
+2015,11,San Joaquin,Rural,11455
+2015,12,Alpine,Lives Alone,75
+2015,12,Alpine,Low Income,30
+2015,12,Alpine,Minority,81
+2015,12,Alpine,Non-English Speaking,0
+2015,12,Alpine,Non-Minority,369
+2015,12,Alpine,Rural,276
+2015,12,Amador,Lives Alone,2205
+2015,12,Amador,Low Income,1090
+2015,12,Amador,Minority,1443
+2015,12,Amador,Non-English Speaking,50
+2015,12,Amador,Non-Minority,11322
+2015,12,Amador,Rural,7670
+2015,12,Calaveras,Lives Alone,2695
+2015,12,Calaveras,Low Income,1735
+2015,12,Calaveras,Minority,1954
+2015,12,Calaveras,Non-English Speaking,65
+2015,12,Calaveras,Non-Minority,14809
+2015,12,Calaveras,Rural,11030
+2015,12,Mariposa,Lives Alone,1130
+2015,12,Mariposa,Low Income,675
+2015,12,Mariposa,Minority,796
+2015,12,Mariposa,Non-English Speaking,*
+2015,12,Mariposa,Non-Minority,5724
+2015,12,Mariposa,Rural,5411
+2015,12,Tuolumne,Lives Alone,3820
+2015,12,Tuolumne,Low Income,1605
+2015,12,Tuolumne,Minority,1884
+2015,12,Tuolumne,Non-English Speaking,30
+2015,12,Tuolumne,Non-Minority,16505
+2015,12,Tuolumne,Rural,7537
+2015,13,San Benito,Lives Alone,1605
+2015,13,San Benito,Low Income,1140
+2015,13,San Benito,Minority,4694
+2015,13,San Benito,Non-English Speaking,630
+2015,13,San Benito,Non-Minority,6110
+2015,13,San Benito,Rural,2576
+2015,13,Santa Cruz,Lives Alone,11685
+2015,13,Santa Cruz,Low Income,5645
+2015,13,Santa Cruz,Minority,13186
+2015,13,Santa Cruz,Non-English Speaking,1775
+2015,13,Santa Cruz,Non-Minority,47809
+2015,13,Santa Cruz,Rural,7012
+2015,14,Fresno,Lives Alone,30030
+2015,14,Fresno,Low Income,24000
+2015,14,Fresno,Minority,76624
+2015,14,Fresno,Non-English Speaking,10920
+2015,14,Fresno,Non-Minority,88019
+2015,14,Fresno,Rural,18289
+2015,14,Madera,Lives Alone,4050
+2015,14,Madera,Low Income,3670
+2015,14,Madera,Minority,10947
+2015,14,Madera,Non-English Speaking,1580
+2015,14,Madera,Non-Minority,19266
+2015,14,Madera,Rural,11935
+2015,15,Kings,Lives Alone,3295
+2015,15,Kings,Low Income,2605
+2015,15,Kings,Minority,9910
+2015,15,Kings,Non-English Speaking,1275
+2015,15,Kings,Non-Minority,12138
+2015,15,Kings,Rural,2645
+2015,15,Tulare,Lives Alone,12100
+2015,15,Tulare,Low Income,11730
+2015,15,Tulare,Minority,32672
+2015,15,Tulare,Non-English Speaking,5130
+2015,15,Tulare,Non-Minority,41459
+2015,15,Tulare,Rural,12008
+2015,16,Inyo,Lives Alone,1610
+2015,16,Inyo,Low Income,730
+2015,16,Inyo,Minority,1108
+2015,16,Inyo,Non-English Speaking,55
+2015,16,Inyo,Non-Minority,4979
+2015,16,Inyo,Rural,2454
+2015,16,Mono,Lives Alone,545
+2015,16,Mono,Low Income,200
+2015,16,Mono,Minority,408
+2015,16,Mono,Non-English Speaking,*
+2015,16,Mono,Non-Minority,2676
+2015,16,Mono,Rural,1415
+2015,17,San Luis Obispo,Lives Alone,13415
+2015,17,San Luis Obispo,Low Income,5450
+2015,17,San Luis Obispo,Minority,10277
+2015,17,San Luis Obispo,Non-English Speaking,460
+2015,17,San Luis Obispo,Non-Minority,61524
+2015,17,San Luis Obispo,Rural,10669
+2015,17,Santa Barbara,Lives Alone,18155
+2015,17,Santa Barbara,Low Income,8145
+2015,17,Santa Barbara,Minority,25838
+2015,17,Santa Barbara,Non-English Speaking,3280
+2015,17,Santa Barbara,Non-Minority,62943
+2015,17,Santa Barbara,Rural,5447
+2015,18,Ventura,Lives Alone,28765
+2015,18,Ventura,Low Income,15040
+2015,18,Ventura,Minority,56938
+2015,18,Ventura,Non-English Speaking,7490
+2015,18,Ventura,Non-Minority,117599
+2015,18,Ventura,Rural,5252
+2015,19,Los Angeles County,Lives Alone,188080
+2015,19,Los Angeles County,Low Income,148165
+2015,19,Los Angeles County,Minority,718302
+2015,19,Los Angeles County,Non-English Speaking,98750
+2015,19,Los Angeles County,Non-Minority,470341
+2015,19,Los Angeles County,Rural,10719
+2015,20,San Bernardino,Lives Alone,52710
+2015,20,San Bernardino,Low Income,44975
+2015,20,San Bernardino,Minority,165858
+2015,20,San Bernardino,Non-English Speaking,15950
+2015,20,San Bernardino,Non-Minority,180947
+2015,20,San Bernardino,Rural,21182
+2015,21,Riverside,Lives Alone,76965
+2015,21,Riverside,Low Income,50595
+2015,21,Riverside,Minority,162377
+2015,21,Riverside,Non-English Speaking,17110
+2015,21,Riverside,Non-Minority,282150
+2015,21,Riverside,Rural,21442
+2015,22,Orange,Lives Alone,100565
+2015,22,Orange,Low Income,56930
+2015,22,Orange,Minority,244317
+2015,22,Orange,Non-English Speaking,27665
+2015,22,Orange,Non-Minority,378590
+2015,22,Orange,Rural,827
+2015,23,San Diego,Lives Alone,109975
+2015,23,San Diego,Low Income,64735
+2015,23,San Diego,Minority,218067
+2015,23,San Diego,Non-English Speaking,21830
+2015,23,San Diego,Non-Minority,405177
+2015,23,San Diego,Rural,22757
+2015,24,Imperial,Lives Alone,4830
+2015,24,Imperial,Low Income,7125
+2015,24,Imperial,Minority,25292
+2015,24,Imperial,Non-English Speaking,6840
+2015,24,Imperial,Non-Minority,7978
+2015,24,Imperial,Rural,4789
+2015,25,Los Angeles City,Lives Alone,138985
+2015,25,Los Angeles City,Low Income,122000
+2015,25,Los Angeles City,Minority,412218
+2015,25,Los Angeles City,Non-English Speaking,64710
+2015,25,Los Angeles City,Non-Minority,288295
+2015,25,Los Angeles City,Rural,723
+2015,26,Lake,Lives Alone,4385
+2015,26,Lake,Low Income,3240
+2015,26,Lake,Minority,3106
+2015,26,Lake,Non-English Speaking,85
+2015,26,Lake,Non-Minority,17035
+2015,26,Lake,Rural,6066
+2015,26,Mendocino,Lives Alone,5745
+2015,26,Mendocino,Low Income,3135
+2015,26,Mendocino,Minority,3691
+2015,26,Mendocino,Non-English Speaking,305
+2015,26,Mendocino,Non-Minority,21680
+2015,26,Mendocino,Rural,11133
+2015,27,Sonoma,Lives Alone,27160
+2015,27,Sonoma,Low Income,10475
+2015,27,Sonoma,Minority,19695
+2015,27,Sonoma,Non-English Speaking,1510
+2015,27,Sonoma,Non-Minority,104094
+2015,27,Sonoma,Rural,17953
+2015,28,Napa,Lives Alone,6850
+2015,28,Napa,Low Income,2930
+2015,28,Napa,Minority,8057
+2015,28,Napa,Non-English Speaking,610
+2015,28,Napa,Non-Minority,26686
+2015,28,Napa,Rural,5223
+2015,28,Solano,Lives Alone,15270
+2015,28,Solano,Low Income,7285
+2015,28,Solano,Minority,42776
+2015,28,Solano,Non-English Speaking,1455
+2015,28,Solano,Non-Minority,49316
+2015,28,Solano,Rural,3719
+2015,29,El Dorado,Lives Alone,7305
+2015,29,El Dorado,Low Income,2935
+2015,29,El Dorado,Minority,6012
+2015,29,El Dorado,Non-English Speaking,220
+2015,29,El Dorado,Non-Minority,45749
+2015,29,El Dorado,Rural,16600
+2015,30,Stanislaus,Lives Alone,17175
+2015,30,Stanislaus,Low Income,12720
+2015,30,Stanislaus,Minority,32884
+2015,30,Stanislaus,Non-English Speaking,4935
+2015,30,Stanislaus,Non-Minority,64235
+2015,30,Stanislaus,Rural,8100
+2015,31,Merced,Lives Alone,6180
+2015,31,Merced,Low Income,6695
+2015,31,Merced,Minority,19869
+2015,31,Merced,Non-English Speaking,3460
+2015,31,Merced,Non-Minority,22434
+2015,31,Merced,Rural,5905
+2015,32,Monterey,Lives Alone,13400
+2015,32,Monterey,Low Income,7520
+2015,32,Monterey,Minority,32006
+2015,32,Monterey,Non-English Speaking,5190
+2015,32,Monterey,Non-Minority,45797
+2015,32,Monterey,Rural,10445
+2015,33,Kern,Lives Alone,24345
+2015,33,Kern,Low Income,19600
+2015,33,Kern,Minority,55603
+2015,33,Kern,Non-English Speaking,7835
+2015,33,Kern,Non-Minority,84041
+2015,33,Kern,Rural,17295
+2016,1,Del Norte,Minority,967
+2016,1,Del Norte,Non-Minority,5694
+2016,1,Del Norte,Rural,2523
+2016,1,Del Norte ,Lives Alone,1790
+2016,1,Del Norte ,Low Income,1330
+2016,1,Del Norte ,Non-English Speaking,25
+2016,1,Humboldt,Minority,3590
+2016,1,Humboldt,Non-Minority,29248
+2016,1,Humboldt,Rural,9202
+2016,1,Humboldt ,Lives Alone,7475
+2016,1,Humboldt ,Low Income,3945
+2016,1,Humboldt ,Non-English Speaking,230
+2016,2,Lassen,Minority,859
+2016,2,Lassen,Non-Minority,6028
+2016,2,Lassen,Rural,3634
+2016,2,Lassen ,Lives Alone,1360
+2016,2,Lassen ,Low Income,830
+2016,2,Lassen ,Non-English Speaking,*
+2016,2,Modoc,Minority,317
+2016,2,Modoc,Non-Minority,2779
+2016,2,Modoc,Rural,2075
+2016,2,Modoc ,Lives Alone,810
+2016,2,Modoc ,Low Income,430
+2016,2,Modoc ,Non-English Speaking,*
+2016,2,Shasta,Minority,4636
+2016,2,Shasta,Non-Minority,43553
+2016,2,Shasta,Rural,14975
+2016,2,Shasta ,Lives Alone,10735
+2016,2,Shasta ,Low Income,5840
+2016,2,Shasta ,Non-English Speaking,175
+2016,2,Siskiyou,Minority,1704
+2016,2,Siskiyou,Non-Minority,12968
+2016,2,Siskiyou,Rural,8733
+2016,2,Siskiyou ,Lives Alone,3395
+2016,2,Siskiyou ,Low Income,2345
+2016,2,Siskiyou ,Non-English Speaking,35
+2016,2,Trinity,Minority,516
+2016,2,Trinity,Non-Minority,4413
+2016,2,Trinity,Rural,4065
+2016,2,Trinity ,Lives Alone,960
+2016,2,Trinity ,Low Income,670
+2016,2,Trinity ,Non-English Speaking,*
+2016,3,Butte,Minority,6874
+2016,3,Butte,Non-Minority,48416
+2016,3,Butte,Rural,10927
+2016,3,Butte ,Lives Alone,13450
+2016,3,Butte ,Low Income,7325
+2016,3,Butte ,Non-English Speaking,550
+2016,3,Colusa,Minority,1556
+2016,3,Colusa,Non-Minority,2878
+2016,3,Colusa,Rural,1435
+2016,3,Colusa ,Lives Alone,940
+2016,3,Colusa ,Low Income,535
+2016,3,Colusa ,Non-English Speaking,365
+2016,3,Glenn,Minority,1397
+2016,3,Glenn,Non-Minority,4810
+2016,3,Glenn,Rural,2329
+2016,3,Glenn ,Lives Alone,1540
+2016,3,Glenn ,Low Income,1310
+2016,3,Glenn ,Non-English Speaking,340
+2016,3,Plumas,Minority,533
+2016,3,Plumas,Non-Minority,6702
+2016,3,Plumas,Rural,4931
+2016,3,Plumas ,Lives Alone,1570
+2016,3,Plumas ,Low Income,865
+2016,3,Plumas ,Non-English Speaking,30
+2016,3,Tehama,Minority,2129
+2016,3,Tehama,Non-Minority,13618
+2016,3,Tehama,Rural,8364
+2016,3,Tehama ,Lives Alone,3290
+2016,3,Tehama ,Low Income,2300
+2016,3,Tehama ,Non-English Speaking,345
+2016,4,Nevada,Minority,2270
+2016,4,Nevada,Non-Minority,31725
+2016,4,Nevada,Rural,11707
+2016,4,Nevada ,Lives Alone,6610
+2016,4,Nevada ,Low Income,3195
+2016,4,Nevada ,Non-English Speaking,130
+2016,4,Placer,Minority,14296
+2016,4,Placer,Non-Minority,82644
+2016,4,Placer,Rural,12428
+2016,4,Placer ,Lives Alone,18080
+2016,4,Placer ,Low Income,8285
+2016,4,Placer ,Non-English Speaking,650
+2016,4,Sacramento,Minority,102706
+2016,4,Sacramento,Non-Minority,182234
+2016,4,Sacramento,Rural,6251
+2016,4,Sacramento ,Lives Alone,61595
+2016,4,Sacramento ,Low Income,36850
+2016,4,Sacramento ,Non-English Speaking,12065
+2016,4,Sierra,Minority,102
+2016,4,Sierra,Non-Minority,1126
+2016,4,Sierra,Rural,1020
+2016,4,Sierra ,Lives Alone,235
+2016,4,Sierra ,Low Income,65
+2016,4,Sierra ,Non-English Speaking,*
+2016,4,Sutter,Minority,6699
+2016,4,Sutter,Non-Minority,12854
+2016,4,Sutter,Rural,2905
+2016,4,Sutter ,Lives Alone,3890
+2016,4,Sutter ,Low Income,2985
+2016,4,Sutter ,Non-English Speaking,1150
+2016,4,Yolo,Minority,11438
+2016,4,Yolo,Non-Minority,25130
+2016,4,Yolo,Rural,3110
+2016,4,Yolo ,Lives Alone,8130
+2016,4,Yolo ,Low Income,4820
+2016,4,Yolo ,Non-English Speaking,2005
+2016,4,Yuba,Minority,3207
+2016,4,Yuba,Non-Minority,9935
+2016,4,Yuba,Rural,4215
+2016,4,Yuba ,Lives Alone,2610
+2016,4,Yuba ,Low Income,2085
+2016,4,Yuba ,Non-English Speaking,275
+2016,5,Marin,Minority,9526
+2016,5,Marin,Non-Minority,66510
+2016,5,Marin,Rural,5180
+2016,5,Marin ,Lives Alone,18570
+2016,5,Marin ,Low Income,5340
+2016,5,Marin ,Non-English Speaking,550
+2016,6,San Francisco,Minority,110892
+2016,6,San Francisco,Non-Minority,77525
+2016,6,San Francisco,Rural,0
+2016,6,San Francisco ,Lives Alone,47510
+2016,6,San Francisco ,Low Income,33410
+2016,6,San Francisco ,Non-English Speaking,20835
+2016,7,Contra Costa,Minority,89324
+2016,7,Contra Costa,Non-Minority,158465
+2016,7,Contra Costa,Rural,1769
+2016,7,Contra Costa ,Lives Alone,45160
+2016,7,Contra Costa ,Low Income,20140
+2016,7,Contra Costa ,Non-English Speaking,5995
+2016,8,San Mateo,Minority,74518
+2016,8,San Mateo,Non-Minority,97381
+2016,8,San Mateo,Rural,3580
+2016,8,San Mateo ,Lives Alone,31350
+2016,8,San Mateo ,Low Income,13750
+2016,8,San Mateo ,Non-English Speaking,5750
+2016,9,Alameda,Minority,166623
+2016,9,Alameda,Non-Minority,149557
+2016,9,Alameda,Rural,1320
+2016,9,Alameda ,Lives Alone,62230
+2016,9,Alameda ,Low Income,36965
+2016,9,Alameda ,Non-English Speaking,17080
+2016,10,Santa Clara,Minority,177470
+2016,10,Santa Clara,Non-Minority,187041
+2016,10,Santa Clara,Rural,4347
+2016,10,Santa Clara ,Lives Alone,56165
+2016,10,Santa Clara ,Low Income,36665
+2016,10,Santa Clara ,Non-English Speaking,18235
+2016,11,San Joaquin,Minority,58421
+2016,11,San Joaquin,Non-Minority,69299
+2016,11,San Joaquin,Rural,11455
+2016,11,San Joaquin ,Lives Alone,21300
+2016,11,San Joaquin ,Low Income,16805
+2016,11,San Joaquin ,Non-English Speaking,6165
+2016,12,Alpine,Minority,61
+2016,12,Alpine,Non-Minority,317
+2016,12,Alpine,Rural,276
+2016,12,Alpine ,Lives Alone,65
+2016,12,Alpine ,Low Income,29
+2016,12,Alpine ,Non-English Speaking,0
+2016,12,Amador,Minority,1155
+2016,12,Amador,Non-Minority,11746
+2016,12,Amador,Rural,7670
+2016,12,Amador ,Lives Alone,2715
+2016,12,Amador ,Low Income,1455
+2016,12,Amador ,Non-English Speaking,70
+2016,12,Calaveras,Minority,1673
+2016,12,Calaveras,Non-Minority,14801
+2016,12,Calaveras,Rural,11030
+2016,12,Calaveras ,Lives Alone,3220
+2016,12,Calaveras ,Low Income,1845
+2016,12,Calaveras ,Non-English Speaking,135
+2016,12,Mariposa,Minority,657
+2016,12,Mariposa,Non-Minority,5826
+2016,12,Mariposa,Rural,5411
+2016,12,Mariposa ,Lives Alone,1200
+2016,12,Mariposa ,Low Income,955
+2016,12,Mariposa ,Non-English Speaking,0
+2016,12,Tuolumne,Minority,1656
+2016,12,Tuolumne,Non-Minority,16996
+2016,12,Tuolumne,Rural,7537
+2016,12,Tuolumne ,Lives Alone,3755
+2016,12,Tuolumne ,Low Income,1950
+2016,12,Tuolumne ,Non-English Speaking,40
+2016,13,San Benito,Minority,4594
+2016,13,San Benito,Non-Minority,6135
+2016,13,San Benito,Rural,2576
+2016,13,San Benito ,Lives Alone,1495
+2016,13,San Benito ,Low Income,1430
+2016,13,San Benito ,Non-English Speaking,720
+2016,13,Santa Cruz,Minority,12703
+2016,13,Santa Cruz,Non-Minority,48185
+2016,13,Santa Cruz,Rural,7012
+2016,13,Santa Cruz ,Lives Alone,12515
+2016,13,Santa Cruz ,Low Income,5900
+2016,13,Santa Cruz ,Non-English Speaking,1810
+2016,14,Fresno,Minority,75258
+2016,14,Fresno,Non-Minority,88254
+2016,14,Fresno,Rural,18289
+2016,14,Fresno ,Lives Alone,31615
+2016,14,Fresno ,Low Income,26750
+2016,14,Fresno ,Non-English Speaking,12250
+2016,14,Madera,Minority,10323
+2016,14,Madera,Non-Minority,19053
+2016,14,Madera,Rural,11935
+2016,14,Madera ,Lives Alone,4225
+2016,14,Madera ,Low Income,4655
+2016,14,Madera ,Non-English Speaking,2035
+2016,15,Kings,Minority,9836
+2016,15,Kings,Non-Minority,11545
+2016,15,Kings,Rural,2645
+2016,15,Kings ,Lives Alone,3490
+2016,15,Kings ,Low Income,3370
+2016,15,Kings ,Non-English Speaking,1280
+2016,15,Tulare,Minority,32197
+2016,15,Tulare,Non-Minority,41263
+2016,15,Tulare,Rural,12008
+2016,15,Tulare ,Lives Alone,11850
+2016,15,Tulare ,Low Income,13370
+2016,15,Tulare ,Non-English Speaking,5800
+2016,16,Inyo,Minority,929
+2016,16,Inyo,Non-Minority,4770
+2016,16,Inyo,Rural,2454
+2016,16,Inyo ,Lives Alone,1745
+2016,16,Inyo ,Low Income,1010
+2016,16,Inyo ,Non-English Speaking,35
+2016,16,Mono,Minority,317
+2016,16,Mono,Non-Minority,2478
+2016,16,Mono,Rural,1415
+2016,16,Mono ,Lives Alone,715
+2016,16,Mono ,Low Income,250
+2016,16,Mono ,Non-English Speaking,80
+2016,17,San Luis Obispo,Minority,10564
+2016,17,San Luis Obispo,Non-Minority,65343
+2016,17,San Luis Obispo,Rural,10669
+2016,17,San Luis Obispo ,Lives Alone,14230
+2016,17,San Luis Obispo ,Low Income,6580
+2016,17,San Luis Obispo ,Non-English Speaking,465
+2016,17,Santa Barbara,Minority,25534
+2016,17,Santa Barbara,Non-Minority,63487
+2016,17,Santa Barbara,Rural,5447
+2016,17,Santa Barbara ,Lives Alone,18700
+2016,17,Santa Barbara ,Low Income,8640
+2016,17,Santa Barbara ,Non-English Speaking,3045
+2016,18,Ventura,Minority,56686
+2016,18,Ventura,Non-Minority,119860
+2016,18,Ventura,Rural,5252
+2016,18,Ventura ,Lives Alone,30825
+2016,18,Ventura ,Low Income,16135
+2016,18,Ventura ,Non-English Speaking,8275
+2016,19,Los Angeles County,Lives Alone,195045
+2016,19,Los Angeles County,Low Income,168520
+2016,19,Los Angeles County,Minority,1125986
+2016,19,Los Angeles County,Non-English Speaking,173315
+2016,19,Los Angeles County,Non-Minority,789509
+2016,19,Los Angeles County,Rural,10719
+2016,20,San Bernardino,Minority,165935
+2016,20,San Bernardino,Non-Minority,180128
+2016,20,San Bernardino,Rural,21182
+2016,20,San Bernardino ,Lives Alone,55335
+2016,20,San Bernardino ,Low Income,49880
+2016,20,San Bernardino ,Non-English Speaking,18810
+2016,21,Riverside,Minority,167030
+2016,21,Riverside,Non-Minority,289935
+2016,21,Riverside,Rural,21442
+2016,21,Riverside ,Lives Alone,78645
+2016,21,Riverside ,Low Income,56830
+2016,21,Riverside ,Non-English Speaking,20290
+2016,22,Orange,Minority,238658
+2016,22,Orange,Non-Minority,388765
+2016,22,Orange,Rural,827
+2016,22,Orange ,Lives Alone,104020
+2016,22,Orange ,Low Income,64875
+2016,22,Orange ,Non-English Speaking,29995
+2016,23,San Diego,Minority,220384
+2016,23,San Diego,Non-Minority,416676
+2016,23,San Diego,Rural,22757
+2016,23,San Diego ,Lives Alone,116365
+2016,23,San Diego ,Low Income,73790
+2016,23,San Diego ,Non-English Speaking,24485
+2016,24,Imperial,Minority,24230
+2016,24,Imperial,Non-Minority,7820
+2016,24,Imperial,Rural,4789
+2016,24,Imperial ,Lives Alone,5030
+2016,24,Imperial ,Low Income,6860
+2016,24,Imperial ,Non-English Speaking,7470
+2016,25,Los Angeles City,Lives Alone,144170
+2016,25,Los Angeles City,Low Income,139700
+2016,25,Los Angeles City,Non-English Speaking,67215
+2016,25,Los Angeles City,Rural,723
+2016,26,Lake,Minority,2616
+2016,26,Lake,Non-Minority,16559
+2016,26,Lake,Rural,6066
+2016,26,Lake ,Lives Alone,4965
+2016,26,Lake ,Low Income,3305
+2016,26,Lake ,Non-English Speaking,65
+2016,26,Mendocino,Minority,3263
+2016,26,Mendocino,Non-Minority,21556
+2016,26,Mendocino,Rural,11133
+2016,26,Mendocino ,Lives Alone,6160
+2016,26,Mendocino ,Low Income,3390
+2016,26,Mendocino ,Non-English Speaking,330
+2016,27,Sonoma,Minority,20098
+2016,27,Sonoma,Non-Minority,110759
+2016,27,Sonoma,Rural,17953
+2016,27,Sonoma ,Lives Alone,28400
+2016,27,Sonoma ,Low Income,11530
+2016,27,Sonoma ,Non-English Speaking,1735
+2016,28,Napa,Minority,7638
+2016,28,Napa,Non-Minority,27002
+2016,28,Napa,Rural,5223
+2016,28,Napa ,Lives Alone,7400
+2016,28,Napa ,Low Income,3320
+2016,28,Napa ,Non-English Speaking,820
+2016,28,Solano,Minority,42431
+2016,28,Solano,Non-Minority,49890
+2016,28,Solano,Rural,3719
+2016,28,Solano ,Lives Alone,16055
+2016,28,Solano ,Low Income,7990
+2016,28,Solano ,Non-English Speaking,1810
+2016,29,El Dorado,Minority,5746
+2016,29,El Dorado,Non-Minority,45341
+2016,29,El Dorado,Rural,16600
+2016,29,El Dorado ,Lives Alone,8525
+2016,29,El Dorado ,Low Income,4260
+2016,29,El Dorado ,Non-English Speaking,415
+2016,30,Stanislaus,Minority,32102
+2016,30,Stanislaus,Non-Minority,64301
+2016,30,Stanislaus,Rural,8100
+2016,30,Stanislaus ,Lives Alone,17505
+2016,30,Stanislaus ,Low Income,13700
+2016,30,Stanislaus ,Non-English Speaking,5370
+2016,31,Merced,Minority,19498
+2016,31,Merced,Non-Minority,22203
+2016,31,Merced,Rural,5905
+2016,31,Merced ,Lives Alone,6875
+2016,31,Merced ,Low Income,6950
+2016,31,Merced ,Non-English Speaking,4060
+2016,32,Monterey,Minority,32999
+2016,32,Monterey,Non-Minority,47556
+2016,32,Monterey,Rural,10445
+2016,32,Monterey ,Lives Alone,13930
+2016,32,Monterey ,Low Income,9005
+2016,32,Monterey ,Non-English Speaking,5705
+2016,33,Kern,Minority,53397
+2016,33,Kern,Non-Minority,83226
+2016,33,Kern,Rural,17295
+2016,33,Kern ,Lives Alone,24870
+2016,33,Kern ,Low Income,21245
+2016,33,Kern ,Non-English Speaking,8740
+2017,1,Del Norte,Lives Alone,1735
+2017,1,Del Norte,Low Income,1340
+2017,1,Del Norte,Minority,1332
+2017,1,Del Norte,Non-English Speaking,30
+2017,1,Del Norte,Non-Minority,5776
+2017,1,Del Norte,Rural,2523
+2017,1,Humboldt,Lives Alone,7165
+2017,1,Humboldt,Low Income,3730
+2017,1,Humboldt,Minority,4313
+2017,1,Humboldt,Non-English Speaking,260
+2017,1,Humboldt,Non-Minority,30232
+2017,1,Humboldt,Rural,9202
+2017,2,Lassen,Lives Alone,1340
+2017,2,Lassen,Low Income,775
+2017,2,Lassen,Minority,1176
+2017,2,Lassen,Non-English Speaking,*
+2017,2,Lassen,Non-Minority,6045
+2017,2,Lassen,Rural,3634
+2017,2,Modoc,Lives Alone,800
+2017,2,Modoc,Low Income,445
+2017,2,Modoc,Minority,398
+2017,2,Modoc,Non-English Speaking,*
+2017,2,Modoc,Non-Minority,2665
+2017,2,Modoc,Rural,2075
+2017,2,Shasta,Lives Alone,10545
+2017,2,Shasta,Low Income,5435
+2017,2,Shasta,Minority,5475
+2017,2,Shasta,Non-English Speaking,215
+2017,2,Shasta,Non-Minority,45597
+2017,2,Shasta,Rural,14975
+2017,2,Siskiyou,Lives Alone,3275
+2017,2,Siskiyou,Low Income,2205
+2017,2,Siskiyou,Minority,2158
+2017,2,Siskiyou,Non-English Speaking,45
+2017,2,Siskiyou,Non-Minority,13569
+2017,2,Siskiyou,Rural,8733
+2017,2,Trinity,Lives Alone,995
+2017,2,Trinity,Low Income,620
+2017,2,Trinity,Minority,645
+2017,2,Trinity,Non-English Speaking,*
+2017,2,Trinity,Non-Minority,4548
+2017,2,Trinity,Rural,4065
+2017,3,Butte,Lives Alone,13495
+2017,3,Butte,Low Income,6680
+2017,3,Butte,Minority,7850
+2017,3,Butte,Non-English Speaking,580
+2017,3,Butte,Non-Minority,52074
+2017,3,Butte,Rural,10927
+2017,3,Colusa,Lives Alone,910
+2017,3,Colusa,Low Income,545
+2017,3,Colusa,Minority,1828
+2017,3,Colusa,Non-English Speaking,330
+2017,3,Colusa,Non-Minority,2918
+2017,3,Colusa,Rural,1435
+2017,3,Glenn,Lives Alone,1435
+2017,3,Glenn,Low Income,1215
+2017,3,Glenn,Minority,1668
+2017,3,Glenn,Non-English Speaking,385
+2017,3,Glenn,Non-Minority,5012
+2017,3,Glenn,Rural,2329
+2017,3,Plumas,Lives Alone,1560
+2017,3,Plumas,Low Income,785
+2017,3,Plumas,Minority,688
+2017,3,Plumas,Non-English Speaking,25
+2017,3,Plumas,Non-Minority,6715
+2017,3,Plumas,Rural,4931
+2017,3,Tehama,Lives Alone,3320
+2017,3,Tehama,Low Income,2345
+2017,3,Tehama,Minority,2573
+2017,3,Tehama,Non-English Speaking,295
+2017,3,Tehama,Non-Minority,14489
+2017,3,Tehama,Rural,8364
+2017,4,Nevada,Lives Alone,6580
+2017,4,Nevada,Low Income,3065
+2017,4,Nevada,Minority,2661
+2017,4,Nevada,Non-English Speaking,95
+2017,4,Nevada,Non-Minority,32117
+2017,4,Nevada,Rural,11707
+2017,4,Placer,Lives Alone,16945
+2017,4,Placer,Low Income,7405
+2017,4,Placer,Minority,14117
+2017,4,Placer,Non-English Speaking,570
+2017,4,Placer,Non-Minority,82551
+2017,4,Placer,Rural,12428
+2017,4,Sacramento,Lives Alone,60200
+2017,4,Sacramento,Low Income,33840
+2017,4,Sacramento,Minority,109739
+2017,4,Sacramento,Non-English Speaking,11285
+2017,4,Sacramento,Non-Minority,186717
+2017,4,Sacramento,Rural,6251
+2017,4,Sierra,Lives Alone,185
+2017,4,Sierra,Low Income,70
+2017,4,Sierra,Minority,128
+2017,4,Sierra,Non-English Speaking,*
+2017,4,Sierra,Non-Minority,1218
+2017,4,Sierra,Rural,1020
+2017,4,Sutter,Lives Alone,3745
+2017,4,Sutter,Low Income,2910
+2017,4,Sutter,Minority,7326
+2017,4,Sutter,Non-English Speaking,1050
+2017,4,Sutter,Non-Minority,13265
+2017,4,Sutter,Rural,2905
+2017,4,Yolo,Lives Alone,7765
+2017,4,Yolo,Low Income,4215
+2017,4,Yolo,Minority,12445
+2017,4,Yolo,Non-English Speaking,1860
+2017,4,Yolo,Non-Minority,25895
+2017,4,Yolo,Rural,3110
+2017,4,Yuba,Lives Alone,2490
+2017,4,Yuba,Low Income,1770
+2017,4,Yuba,Minority,3776
+2017,4,Yuba,Non-English Speaking,220
+2017,4,Yuba,Non-Minority,10337
+2017,4,Yuba,Rural,4215
+2017,5,Marin,Lives Alone,17690
+2017,5,Marin,Low Income,5160
+2017,5,Marin,Minority,10166
+2017,5,Marin,Non-English Speaking,500
+2017,5,Marin,Non-Minority,65055
+2017,5,Marin,Rural,5180
+2017,6,San Francisco,Lives Alone,46670
+2017,6,San Francisco,Low Income,32850
+2017,6,San Francisco,Minority,117235
+2017,6,San Francisco,Non-English Speaking,19940
+2017,6,San Francisco,Non-Minority,73687
+2017,6,San Francisco,Rural,0
+2017,7,Contra Costa,Lives Alone,44490
+2017,7,Contra Costa,Low Income,19570
+2017,7,Contra Costa,Minority,93117
+2017,7,Contra Costa,Non-English Speaking,5765
+2017,7,Contra Costa,Non-Minority,156901
+2017,7,Contra Costa,Rural,1769
+2017,8,San Mateo,Lives Alone,30685
+2017,8,San Mateo,Low Income,13115
+2017,8,San Mateo,Minority,78936
+2017,8,San Mateo,Non-English Speaking,5370
+2017,8,San Mateo,Non-Minority,98176
+2017,8,San Mateo,Rural,3580
+2017,9,Alameda,Lives Alone,60925
+2017,9,Alameda,Low Income,33765
+2017,9,Alameda,Minority,175886
+2017,9,Alameda,Non-English Speaking,15515
+2017,9,Alameda,Non-Minority,155148
+2017,9,Alameda,Rural,1320
+2017,10,Santa Clara,Lives Alone,54695
+2017,10,Santa Clara,Low Income,34305
+2017,10,Santa Clara,Minority,187192
+2017,10,Santa Clara,Non-English Speaking,17735
+2017,10,Santa Clara,Non-Minority,188480
+2017,10,Santa Clara,Rural,4347
+2017,11,San Joaquin,Lives Alone,21515
+2017,11,San Joaquin,Low Income,15870
+2017,11,San Joaquin,Minority,61688
+2017,11,San Joaquin,Non-English Speaking,5885
+2017,11,San Joaquin,Non-Minority,70763
+2017,11,San Joaquin,Rural,11455
+2017,12,Alpine,Lives Alone,80
+2017,12,Alpine,Low Income,29
+2017,12,Alpine,Minority,84
+2017,12,Alpine,Non-English Speaking,0
+2017,12,Alpine,Non-Minority,391
+2017,12,Alpine,Rural,276
+2017,12,Amador,Lives Alone,2525
+2017,12,Amador,Low Income,1170
+2017,12,Amador,Minority,1533
+2017,12,Amador,Non-English Speaking,55
+2017,12,Amador,Non-Minority,11613
+2017,12,Amador,Rural,7670
+2017,12,Calaveras,Lives Alone,2815
+2017,12,Calaveras,Low Income,1615
+2017,12,Calaveras,Minority,2093
+2017,12,Calaveras,Non-English Speaking,65
+2017,12,Calaveras,Non-Minority,15222
+2017,12,Calaveras,Rural,11030
+2017,12,Mariposa,Lives Alone,1180
+2017,12,Mariposa,Low Income,815
+2017,12,Mariposa,Minority,846
+2017,12,Mariposa,Non-English Speaking,0
+2017,12,Mariposa,Non-Minority,5870
+2017,12,Mariposa,Rural,5411
+2017,12,Tuolumne,Lives Alone,3645
+2017,12,Tuolumne,Low Income,1750
+2017,12,Tuolumne,Minority,1993
+2017,12,Tuolumne,Non-English Speaking,45
+2017,12,Tuolumne,Non-Minority,16786
+2017,12,Tuolumne,Rural,7537
+2017,13,San Benito,Lives Alone,1540
+2017,13,San Benito,Low Income,1295
+2017,13,San Benito,Minority,4951
+2017,13,San Benito,Non-English Speaking,780
+2017,13,San Benito,Non-Minority,6345
+2017,13,San Benito,Rural,2576
+2017,13,Santa Cruz,Lives Alone,11955
+2017,13,Santa Cruz,Low Income,5675
+2017,13,Santa Cruz,Minority,14006
+2017,13,Santa Cruz,Non-English Speaking,1860
+2017,13,Santa Cruz,Non-Minority,49238
+2017,13,Santa Cruz,Rural,7012
+2017,14,Fresno,Lives Alone,30875
+2017,14,Fresno,Low Income,24745
+2017,14,Fresno,Minority,80978
+2017,14,Fresno,Non-English Speaking,11715
+2017,14,Fresno,Non-Minority,89691
+2017,14,Fresno,Rural,18289
+2017,14,Madera,Lives Alone,4195
+2017,14,Madera,Low Income,4450
+2017,14,Madera,Minority,11565
+2017,14,Madera,Non-English Speaking,1910
+2017,14,Madera,Non-Minority,19885
+2017,14,Madera,Rural,11935
+2017,15,Kings,Lives Alone,3350
+2017,15,Kings,Low Income,3070
+2017,15,Kings,Minority,10531
+2017,15,Kings,Non-English Speaking,1270
+2017,15,Kings,Non-Minority,12523
+2017,15,Kings,Rural,2645
+2017,15,Tulare,Lives Alone,12100
+2017,15,Tulare,Low Income,12755
+2017,15,Tulare,Minority,34486
+2017,15,Tulare,Non-English Speaking,5680
+2017,15,Tulare,Non-Minority,42302
+2017,15,Tulare,Rural,12008
+2017,16,Inyo,Lives Alone,1735
+2017,16,Inyo,Low Income,860
+2017,16,Inyo,Minority,1177
+2017,16,Inyo,Non-English Speaking,25
+2017,16,Inyo,Non-Minority,5086
+2017,16,Inyo,Rural,2454
+2017,16,Mono,Lives Alone,620
+2017,16,Mono,Low Income,225
+2017,16,Mono,Minority,443
+2017,16,Mono,Non-English Speaking,55
+2017,16,Mono,Non-Minority,2774
+2017,16,Mono,Rural,1415
+2017,17,San Luis Obispo,Lives Alone,14070
+2017,17,San Luis Obispo,Low Income,6125
+2017,17,San Luis Obispo,Minority,10857
+2017,17,San Luis Obispo,Non-English Speaking,395
+2017,17,San Luis Obispo,Non-Minority,63290
+2017,17,San Luis Obispo,Rural,10669
+2017,17,Santa Barbara,Lives Alone,18385
+2017,17,Santa Barbara,Low Income,8535
+2017,17,Santa Barbara,Minority,27172
+2017,17,Santa Barbara,Non-English Speaking,3160
+2017,17,Santa Barbara,Non-Minority,63812
+2017,17,Santa Barbara,Rural,5447
+2017,18,Ventura,Lives Alone,29785
+2017,18,Ventura,Low Income,15340
+2017,18,Ventura,Minority,59847
+2017,18,Ventura,Non-English Speaking,8225
+2017,18,Ventura,Non-Minority,120855
+2017,18,Ventura,Rural,5252
+2017,19,Los Angeles County,Lives Alone,191323
+2017,19,Los Angeles County,Low Income,157891
+2017,19,Los Angeles County,Minority,749784
+2017,19,Los Angeles County,Non-English Speaking,100373
+2017,19,Los Angeles County,Non-Minority,477432
+2017,19,Los Angeles County,Rural,10719
+2017,20,San Bernardino,Lives Alone,54250
+2017,20,San Bernardino,Low Income,47795
+2017,20,San Bernardino,Minority,175524
+2017,20,San Bernardino,Non-English Speaking,17065
+2017,20,San Bernardino,Non-Minority,186975
+2017,20,San Bernardino,Rural,21182
+2017,21,Riverside,Lives Alone,77995
+2017,21,Riverside,Low Income,53930
+2017,21,Riverside,Minority,172226
+2017,21,Riverside,Non-English Speaking,19310
+2017,21,Riverside,Non-Minority,289613
+2017,21,Riverside,Rural,21442
+2017,22,Orange,Lives Alone,102265
+2017,22,Orange,Low Income,59975
+2017,22,Orange,Minority,257541
+2017,22,Orange,Non-English Speaking,28505
+2017,22,Orange,Non-Minority,387520
+2017,22,Orange,Rural,827
+2017,23,San Diego,Lives Alone,113565
+2017,23,San Diego,Low Income,68095
+2017,23,San Diego,Minority,229514
+2017,23,San Diego,Non-English Speaking,23275
+2017,23,San Diego,Non-Minority,415896
+2017,23,San Diego,Rural,22757
+2017,24,Imperial,Lives Alone,5045
+2017,24,Imperial,Low Income,6990
+2017,24,Imperial,Minority,26878
+2017,24,Imperial,Non-English Speaking,7090
+2017,24,Imperial,Non-Minority,8197
+2017,24,Imperial,Rural,4789
+2017,25,Los Angeles City,Lives Alone,141572
+2017,25,Los Angeles City,Low Income,130889
+2017,25,Los Angeles City,Minority,432655
+2017,25,Los Angeles City,Non-English Speaking,66382
+2017,25,Los Angeles City,Non-Minority,292642
+2017,25,Los Angeles City,Rural,723
+2017,26,Lake,Lives Alone,4500
+2017,26,Lake,Low Income,3265
+2017,26,Lake,Minority,3283
+2017,26,Lake,Non-English Speaking,40
+2017,26,Lake,Non-Minority,17619
+2017,26,Lake,Rural,6066
+2017,26,Mendocino,Lives Alone,6055
+2017,26,Mendocino,Low Income,3365
+2017,26,Mendocino,Minority,3866
+2017,26,Mendocino,Non-English Speaking,225
+2017,26,Mendocino,Non-Minority,22070
+2017,26,Mendocino,Rural,11133
+2017,27,Sonoma,Lives Alone,27535
+2017,27,Sonoma,Low Income,10445
+2017,27,Sonoma,Minority,20925
+2017,27,Sonoma,Non-English Speaking,1540
+2017,27,Sonoma,Non-Minority,106523
+2017,27,Sonoma,Rural,17953
+2017,28,Napa,Lives Alone,7130
+2017,28,Napa,Low Income,3215
+2017,28,Napa,Minority,8568
+2017,28,Napa,Non-English Speaking,735
+2017,28,Napa,Non-Minority,27066
+2017,28,Napa,Rural,5223
+2017,28,Solano,Lives Alone,15410
+2017,28,Solano,Low Income,7495
+2017,28,Solano,Minority,44933
+2017,28,Solano,Non-English Speaking,1460
+2017,28,Solano,Non-Minority,50995
+2017,28,Solano,Rural,3719
+2017,29,El Dorado,Lives Alone,7895
+2017,29,El Dorado,Low Income,3425
+2017,29,El Dorado,Minority,6372
+2017,29,El Dorado,Non-English Speaking,285
+2017,29,El Dorado,Non-Minority,47519
+2017,29,El Dorado,Rural,16600
+2017,30,Stanislaus,Lives Alone,17025
+2017,30,Stanislaus,Low Income,13065
+2017,30,Stanislaus,Minority,34929
+2017,30,Stanislaus,Non-English Speaking,5130
+2017,30,Stanislaus,Non-Minority,65913
+2017,30,Stanislaus,Rural,8100
+2017,31,Merced,Lives Alone,6565
+2017,31,Merced,Low Income,6780
+2017,31,Merced,Minority,20914
+2017,31,Merced,Non-English Speaking,3885
+2017,31,Merced,Non-Minority,23020
+2017,31,Merced,Rural,5905
+2017,32,Monterey,Lives Alone,13595
+2017,32,Monterey,Low Income,8465
+2017,32,Monterey,Minority,33749
+2017,32,Monterey,Non-English Speaking,5545
+2017,32,Monterey,Non-Minority,46324
+2017,32,Monterey,Rural,10445
+2017,33,Kern,Lives Alone,24725
+2017,33,Kern,Low Income,20120
+2017,33,Kern,Minority,59340
+2017,33,Kern,Non-English Speaking,8255
+2017,33,Kern,Non-Minority,85945
+2017,33,Kern,Rural,17295
+2018,1,Del Norte,Lives Alone,1790
+2018,1,Del Norte,Low Income,1330
+2018,1,Del Norte,Minority,983
+2018,1,Del Norte,Non-English Speaking,25
+2018,1,Del Norte,Non-Minority,5912
+2018,1,Del Norte,Rural,2523
+2018,1,Humboldt,Lives Alone,7475
+2018,1,Humboldt,Low Income,3945
+2018,1,Humboldt,Minority,3750
+2018,1,Humboldt,Non-English Speaking,230
+2018,1,Humboldt,Non-Minority,30625
+2018,1,Humboldt,Rural,9202
+2018,2,Lassen,Lives Alone,1360
+2018,2,Lassen,Low Income,830
+2018,2,Lassen,Minority,630
+2018,2,Lassen,Non-English Speaking,*
+2018,2,Lassen,Non-Minority,6651
+2018,2,Lassen,Rural,3634
+2018,2,Modoc,Lives Alone,810
+2018,2,Modoc,Low Income,430
+2018,2,Modoc,Minority,320
+2018,2,Modoc,Non-English Speaking,*
+2018,2,Modoc,Non-Minority,2868
+2018,2,Modoc,Rural,2075
+2018,2,Shasta,Lives Alone,10735
+2018,2,Shasta,Low Income,5840
+2018,2,Shasta,Minority,4907
+2018,2,Shasta,Non-English Speaking,175
+2018,2,Shasta,Non-Minority,44859
+2018,2,Shasta,Rural,14975
+2018,2,Siskiyou,Lives Alone,3395
+2018,2,Siskiyou,Low Income,2345
+2018,2,Siskiyou,Minority,1823
+2018,2,Siskiyou,Non-English Speaking,35
+2018,2,Siskiyou,Non-Minority,13325
+2018,2,Siskiyou,Rural,8733
+2018,2,Trinity,Lives Alone,960
+2018,2,Trinity,Low Income,670
+2018,2,Trinity,Minority,564
+2018,2,Trinity,Non-English Speaking,*
+2018,2,Trinity,Non-Minority,4575
+2018,2,Trinity,Rural,4065
+2018,3,Butte,Lives Alone,13450
+2018,3,Butte,Low Income,7325
+2018,3,Butte,Minority,7769
+2018,3,Butte,Non-English Speaking,550
+2018,3,Butte,Non-Minority,49581
+2018,3,Butte,Rural,10927
+2018,3,Colusa,Lives Alone,940
+2018,3,Colusa,Low Income,535
+2018,3,Colusa,Minority,1652
+2018,3,Colusa,Non-English Speaking,365
+2018,3,Colusa,Non-Minority,3071
+2018,3,Colusa,Rural,1435
+2018,3,Glenn,Lives Alone,1540
+2018,3,Glenn,Low Income,1310
+2018,3,Glenn,Minority,1457
+2018,3,Glenn,Non-English Speaking,340
+2018,3,Glenn,Non-Minority,5054
+2018,3,Glenn,Rural,2329
+2018,3,Plumas,Lives Alone,1570
+2018,3,Plumas,Low Income,865
+2018,3,Plumas,Minority,623
+2018,3,Plumas,Non-English Speaking,30
+2018,3,Plumas,Non-Minority,6928
+2018,3,Plumas,Rural,4931
+2018,3,Tehama,Lives Alone,3290
+2018,3,Tehama,Low Income,2300
+2018,3,Tehama,Minority,2410
+2018,3,Tehama,Non-English Speaking,345
+2018,3,Tehama,Non-Minority,13855
+2018,3,Tehama,Rural,8364
+2018,4,Nevada,Lives Alone,6610
+2018,4,Nevada,Low Income,3195
+2018,4,Nevada,Minority,2534
+2018,4,Nevada,Non-English Speaking,130
+2018,4,Nevada,Non-Minority,32938
+2018,4,Nevada,Rural,11707
+2018,4,Placer,Lives Alone,18080
+2018,4,Placer,Low Income,8285
+2018,4,Placer,Minority,15892
+2018,4,Placer,Non-English Speaking,650
+2018,4,Placer,Non-Minority,88808
+2018,4,Placer,Rural,12428
+2018,4,Sacramento,Lives Alone,61595
+2018,4,Sacramento,Low Income,36850
+2018,4,Sacramento,Minority,115169
+2018,4,Sacramento,Non-English Speaking,12065
+2018,4,Sacramento,Non-Minority,189304
+2018,4,Sacramento,Rural,6251
+2018,4,Sierra,Lives Alone,235
+2018,4,Sierra,Low Income,65
+2018,4,Sierra,Minority,78
+2018,4,Sierra,Non-English Speaking,*
+2018,4,Sierra,Non-Minority,1202
+2018,4,Sierra,Rural,1020
+2018,4,Sutter,Lives Alone,3890
+2018,4,Sutter,Low Income,2985
+2018,4,Sutter,Minority,7259
+2018,4,Sutter,Non-English Speaking,1150
+2018,4,Sutter,Non-Minority,13202
+2018,4,Sutter,Rural,2905
+2018,4,Yolo,Lives Alone,8130
+2018,4,Yolo,Low Income,4820
+2018,4,Yolo,Minority,12710
+2018,4,Yolo,Non-English Speaking,2005
+2018,4,Yolo,Non-Minority,26518
+2018,4,Yolo,Rural,3110
+2018,4,Yuba,Lives Alone,2610
+2018,4,Yuba,Low Income,2085
+2018,4,Yuba,Minority,3535
+2018,4,Yuba,Non-English Speaking,275
+2018,4,Yuba,Non-Minority,10460
+2018,4,Yuba,Rural,4215
+2018,5,Marin,Lives Alone,18570
+2018,5,Marin,Low Income,5340
+2018,5,Marin,Minority,10484
+2018,5,Marin,Non-English Speaking,550
+2018,5,Marin,Non-Minority,68873
+2018,5,Marin,Rural,5180
+2018,6,San Francisco,Lives Alone,47510
+2018,6,San Francisco,Low Income,33410
+2018,6,San Francisco,Minority,120920
+2018,6,San Francisco,Non-English Speaking,20835
+2018,6,San Francisco,Non-Minority,77858
+2018,6,San Francisco,Rural,0
+2018,7,Contra Costa,Lives Alone,45160
+2018,7,Contra Costa,Low Income,20140
+2018,7,Contra Costa,Minority,102869
+2018,7,Contra Costa,Non-English Speaking,5995
+2018,7,Contra Costa,Non-Minority,163923
+2018,7,Contra Costa,Rural,1769
+2018,8,San Mateo,Lives Alone,31350
+2018,8,San Mateo,Low Income,13750
+2018,8,San Mateo,Minority,83486
+2018,8,San Mateo,Non-English Speaking,5750
+2018,8,San Mateo,Non-Minority,99687
+2018,8,San Mateo,Rural,3580
+2018,9,Alameda,Lives Alone,62230
+2018,9,Alameda,Low Income,36965
+2018,9,Alameda,Minority,186134
+2018,9,Alameda,Non-English Speaking,17080
+2018,9,Alameda,Non-Minority,152887
+2018,9,Alameda,Rural,1320
+2018,10,Santa Clara,Lives Alone,56165
+2018,10,Santa Clara,Low Income,36665
+2018,10,Santa Clara,Minority,202710
+2018,10,Santa Clara,Non-English Speaking,18235
+2018,10,Santa Clara,Non-Minority,190939
+2018,10,Santa Clara,Rural,4347
+2018,11,San Joaquin,Lives Alone,21300
+2018,11,San Joaquin,Low Income,16805
+2018,11,San Joaquin,Minority,64864
+2018,11,San Joaquin,Non-English Speaking,6165
+2018,11,San Joaquin,Non-Minority,72423
+2018,11,San Joaquin,Rural,11455
+2018,12,Alpine,Lives Alone,65
+2018,12,Alpine,Low Income,29
+2018,12,Alpine,Minority,48
+2018,12,Alpine,Non-English Speaking,0
+2018,12,Alpine,Non-Minority,349
+2018,12,Alpine,Rural,276
+2018,12,Amador,Lives Alone,2715
+2018,12,Amador,Low Income,1455
+2018,12,Amador,Minority,1301
+2018,12,Amador,Non-English Speaking,70
+2018,12,Amador,Non-Minority,12013
+2018,12,Amador,Rural,7670
+2018,12,Calaveras,Lives Alone,3220
+2018,12,Calaveras,Low Income,1845
+2018,12,Calaveras,Minority,1882
+2018,12,Calaveras,Non-English Speaking,135
+2018,12,Calaveras,Non-Minority,15361
+2018,12,Calaveras,Rural,11030
+2018,12,Mariposa,Lives Alone,1200
+2018,12,Mariposa,Low Income,955
+2018,12,Mariposa,Minority,706
+2018,12,Mariposa,Non-English Speaking,0
+2018,12,Mariposa,Non-Minority,6105
+2018,12,Mariposa,Rural,5411
+2018,12,Tuolumne,Lives Alone,3755
+2018,12,Tuolumne,Low Income,1950
+2018,12,Tuolumne,Minority,1990
+2018,12,Tuolumne,Non-English Speaking,40
+2018,12,Tuolumne,Non-Minority,17327
+2018,12,Tuolumne,Rural,7537
+2018,13,San Benito,Lives Alone,1495
+2018,13,San Benito,Low Income,1430
+2018,13,San Benito,Minority,5172
+2018,13,San Benito,Non-English Speaking,720
+2018,13,San Benito,Non-Minority,6534
+2018,13,San Benito,Rural,2576
+2018,13,Santa Cruz,Lives Alone,12515
+2018,13,Santa Cruz,Low Income,5900
+2018,13,Santa Cruz,Minority,14344
+2018,13,Santa Cruz,Non-English Speaking,1810
+2018,13,Santa Cruz,Non-Minority,50939
+2018,13,Santa Cruz,Rural,7012
+2018,14,Fresno,Lives Alone,31615
+2018,14,Fresno,Low Income,26750
+2018,14,Fresno,Minority,83551
+2018,14,Fresno,Non-English Speaking,12250
+2018,14,Fresno,Non-Minority,91457
+2018,14,Fresno,Rural,18289
+2018,14,Madera,Lives Alone,4225
+2018,14,Madera,Low Income,4655
+2018,14,Madera,Minority,11568
+2018,14,Madera,Non-English Speaking,2035
+2018,14,Madera,Non-Minority,19493
+2018,14,Madera,Rural,11935
+2018,15,Kings,Lives Alone,3490
+2018,15,Kings,Low Income,3370
+2018,15,Kings,Minority,10543
+2018,15,Kings,Non-English Speaking,1280
+2018,15,Kings,Non-Minority,12080
+2018,15,Kings,Rural,2645
+2018,15,Tulare,Lives Alone,11850
+2018,15,Tulare,Low Income,13370
+2018,15,Tulare,Minority,35614
+2018,15,Tulare,Non-English Speaking,5800
+2018,15,Tulare,Non-Minority,42535
+2018,15,Tulare,Rural,12008
+2018,16,Inyo,Lives Alone,1745
+2018,16,Inyo,Low Income,1010
+2018,16,Inyo,Minority,981
+2018,16,Inyo,Non-English Speaking,35
+2018,16,Inyo,Non-Minority,4979
+2018,16,Inyo,Rural,2454
+2018,16,Mono,Lives Alone,715
+2018,16,Mono,Low Income,250
+2018,16,Mono,Minority,363
+2018,16,Mono,Non-English Speaking,80
+2018,16,Mono,Non-Minority,2791
+2018,16,Mono,Rural,1415
+2018,17,San Luis Obispo,Lives Alone,14230
+2018,17,San Luis Obispo,Low Income,6580
+2018,17,San Luis Obispo,Minority,11363
+2018,17,San Luis Obispo,Non-English Speaking,465
+2018,17,San Luis Obispo,Non-Minority,69198
+2018,17,San Luis Obispo,Rural,10669
+2018,17,Santa Barbara,Lives Alone,18700
+2018,17,Santa Barbara,Low Income,8640
+2018,17,Santa Barbara,Minority,28438
+2018,17,Santa Barbara,Non-English Speaking,3045
+2018,17,Santa Barbara,Non-Minority,65494
+2018,17,Santa Barbara,Rural,5447
+2018,18,Ventura,Lives Alone,30825
+2018,18,Ventura,Low Income,16135
+2018,18,Ventura,Minority,64181
+2018,18,Ventura,Non-English Speaking,8275
+2018,18,Ventura,Non-Minority,125397
+2018,18,Ventura,Rural,5252
+2018,19,Los Angeles County,Lives Alone,195045
+2018,19,Los Angeles County,Low Income,172490
+2018,19,Los Angeles County,Minority,794891
+2018,19,Los Angeles County,Non-English Speaking,106100
+2018,19,Los Angeles County,Non-Minority,497756
+2018,19,Los Angeles County,Rural,10719
+2018,20,San Bernardino,Lives Alone,55335
+2018,20,San Bernardino,Low Income,49880
+2018,20,San Bernardino,Minority,191727
+2018,20,San Bernardino,Non-English Speaking,18810
+2018,20,San Bernardino,Non-Minority,182443
+2018,20,San Bernardino,Rural,21182
+2018,21,Riverside,Lives Alone,78645
+2018,21,Riverside,Low Income,56830
+2018,21,Riverside,Minority,193031
+2018,21,Riverside,Non-English Speaking,20290
+2018,21,Riverside,Non-Minority,304032
+2018,21,Riverside,Rural,21442
+2018,22,Orange,Lives Alone,104020
+2018,22,Orange,Low Income,64875
+2018,22,Orange,Minority,272982
+2018,22,Orange,Non-English Speaking,29995
+2018,22,Orange,Non-Minority,401958
+2018,22,Orange,Rural,827
+2018,23,San Diego,Lives Alone,116365
+2018,23,San Diego,Low Income,73790
+2018,23,San Diego,Minority,248569
+2018,23,San Diego,Non-English Speaking,24485
+2018,23,San Diego,Non-Minority,433877
+2018,23,San Diego,Rural,22757
+2018,24,Imperial,Lives Alone,5030
+2018,24,Imperial,Low Income,6860
+2018,24,Imperial,Minority,27481
+2018,24,Imperial,Non-English Speaking,7470
+2018,24,Imperial,Non-Minority,6819
+2018,24,Imperial,Rural,4789
+2018,25,Los Angeles City,Lives Alone,144170
+2018,25,Los Angeles City,Low Income,135730
+2018,25,Los Angeles City,Minority,456060
+2018,25,Los Angeles City,Non-English Speaking,67215
+2018,25,Los Angeles City,Non-Minority,307907
+2018,25,Los Angeles City,Rural,723
+2018,26,Lake,Lives Alone,4965
+2018,26,Lake,Low Income,3305
+2018,26,Lake,Minority,3087
+2018,26,Lake,Non-English Speaking,65
+2018,26,Lake,Non-Minority,16758
+2018,26,Lake,Rural,6066
+2018,26,Mendocino,Lives Alone,6160
+2018,26,Mendocino,Low Income,3390
+2018,26,Mendocino,Minority,3648
+2018,26,Mendocino,Non-English Speaking,330
+2018,26,Mendocino,Non-Minority,22187
+2018,26,Mendocino,Rural,11133
+2018,27,Sonoma,Lives Alone,28400
+2018,27,Sonoma,Low Income,11530
+2018,27,Sonoma,Minority,22670
+2018,27,Sonoma,Non-English Speaking,1735
+2018,27,Sonoma,Non-Minority,116929
+2018,27,Sonoma,Rural,17953
+2018,28,Napa,Lives Alone,7400
+2018,28,Napa,Low Income,3320
+2018,28,Napa,Minority,8635
+2018,28,Napa,Non-English Speaking,820
+2018,28,Napa,Non-Minority,27434
+2018,28,Napa,Rural,5223
+2018,28,Solano,Lives Alone,16055
+2018,28,Solano,Low Income,7990
+2018,28,Solano,Minority,47069
+2018,28,Solano,Non-English Speaking,1810
+2018,28,Solano,Non-Minority,52913
+2018,28,Solano,Rural,3719
+2018,29,El Dorado,Lives Alone,8525
+2018,29,El Dorado,Low Income,4260
+2018,29,El Dorado,Minority,6530
+2018,29,El Dorado,Non-English Speaking,415
+2018,29,El Dorado,Non-Minority,48876
+2018,29,El Dorado,Rural,16600
+2018,30,Stanislaus,Lives Alone,17505
+2018,30,Stanislaus,Low Income,13700
+2018,30,Stanislaus,Minority,36554
+2018,30,Stanislaus,Non-English Speaking,5370
+2018,30,Stanislaus,Non-Minority,66560
+2018,30,Stanislaus,Rural,8100
+2018,31,Merced,Lives Alone,6875
+2018,31,Merced,Low Income,6950
+2018,31,Merced,Minority,21882
+2018,31,Merced,Non-English Speaking,4060
+2018,31,Merced,Non-Minority,22677
+2018,31,Merced,Rural,5905
+2018,32,Monterey,Lives Alone,13930
+2018,32,Monterey,Low Income,9005
+2018,32,Monterey,Minority,36859
+2018,32,Monterey,Non-English Speaking,5705
+2018,32,Monterey,Non-Minority,48377
+2018,32,Monterey,Rural,10445
+2018,33,Kern,Lives Alone,24870
+2018,33,Kern,Low Income,21245
+2018,33,Kern,Minority,59491
+2018,33,Kern,Non-English Speaking,8740
+2018,33,Kern,Non-Minority,87361
+2018,33,Kern,Rural,17295
+2019,1,Del Norte,Lives Alone,1695
+2019,1,Del Norte,Low Income,1170
+2019,1,Del Norte,Minority,995
+2019,1,Del Norte,Non-English Speaking,35
+2019,1,Del Norte,Non-Minority,5999
+2019,1,Del Norte,Rural,2523
+2019,1,Humboldt,Lives Alone,7570
+2019,1,Humboldt,Low Income,3945
+2019,1,Humboldt,Minority,3723
+2019,1,Humboldt,Non-English Speaking,290
+2019,1,Humboldt,Non-Minority,30390
+2019,1,Humboldt,Rural,9202
+2019,2,Lassen,Lives Alone,1410
+2019,2,Lassen,Low Income,805
+2019,2,Lassen,Minority,630
+2019,2,Lassen,Non-English Speaking,*
+2019,2,Lassen,Non-Minority,6638
+2019,2,Lassen,Rural,3634
+2019,2,Modoc,Lives Alone,820
+2019,2,Modoc,Low Income,530
+2019,2,Modoc,Minority,320
+2019,2,Modoc,Non-English Speaking,*
+2019,2,Modoc,Non-Minority,2875
+2019,2,Modoc,Rural,2075
+2019,2,Shasta,Lives Alone,10855
+2019,2,Shasta,Low Income,5900
+2019,2,Shasta,Minority,4896
+2019,2,Shasta,Non-English Speaking,200
+2019,2,Shasta,Non-Minority,44736
+2019,2,Shasta,Rural,14975
+2019,2,Siskiyou,Lives Alone,3470
+2019,2,Siskiyou,Low Income,2365
+2019,2,Siskiyou,Minority,1823
+2019,2,Siskiyou,Non-English Speaking,70
+2019,2,Siskiyou,Non-Minority,13299
+2019,2,Siskiyou,Rural,8733
+2019,2,Trinity,Lives Alone,1015
+2019,2,Trinity,Low Income,875
+2019,2,Trinity,Minority,564
+2019,2,Trinity,Non-English Speaking,*
+2019,2,Trinity,Non-Minority,4575
+2019,2,Trinity,Rural,4065
+2019,3,Butte,Lives Alone,13325
+2019,3,Butte,Low Income,7710
+2019,3,Butte,Minority,7772
+2019,3,Butte,Non-English Speaking,490
+2019,3,Butte,Non-Minority,49628
+2019,3,Butte,Rural,10927
+2019,3,Colusa,Lives Alone,875
+2019,3,Colusa,Low Income,500
+2019,3,Colusa,Minority,1651
+2019,3,Colusa,Non-English Speaking,410
+2019,3,Colusa,Non-Minority,3071
+2019,3,Colusa,Rural,1435
+2019,3,Glenn,Lives Alone,1580
+2019,3,Glenn,Low Income,1285
+2019,3,Glenn,Minority,1457
+2019,3,Glenn,Non-English Speaking,350
+2019,3,Glenn,Non-Minority,5054
+2019,3,Glenn,Rural,2329
+2019,3,Plumas,Lives Alone,1585
+2019,3,Plumas,Low Income,890
+2019,3,Plumas,Minority,624
+2019,3,Plumas,Non-English Speaking,35
+2019,3,Plumas,Non-Minority,6961
+2019,3,Plumas,Rural,4931
+2019,3,Tehama,Lives Alone,3255
+2019,3,Tehama,Low Income,2550
+2019,3,Tehama,Minority,2411
+2019,3,Tehama,Non-English Speaking,315
+2019,3,Tehama,Non-Minority,13867
+2019,3,Tehama,Rural,8364
+2019,4,Nevada,Lives Alone,6990
+2019,4,Nevada,Low Income,3760
+2019,4,Nevada,Minority,2534
+2019,4,Nevada,Non-English Speaking,190
+2019,4,Nevada,Non-Minority,32951
+2019,4,Nevada,Rural,11707
+2019,4,Placer,Lives Alone,19115
+2019,4,Placer,Low Income,8725
+2019,4,Placer,Minority,15998
+2019,4,Placer,Non-English Speaking,765
+2019,4,Placer,Non-Minority,89419
+2019,4,Placer,Rural,12428
+2019,4,Sacramento,Lives Alone,63355
+2019,4,Sacramento,Low Income,40115
+2019,4,Sacramento,Minority,115093
+2019,4,Sacramento,Non-English Speaking,12065
+2019,4,Sacramento,Non-Minority,189175
+2019,4,Sacramento,Rural,6251
+2019,4,Sierra,Lives Alone,270
+2019,4,Sierra,Low Income,85
+2019,4,Sierra,Minority,78
+2019,4,Sierra,Non-English Speaking,0
+2019,4,Sierra,Non-Minority,1210
+2019,4,Sierra,Rural,1020
+2019,4,Sutter,Lives Alone,3875
+2019,4,Sutter,Low Income,3105
+2019,4,Sutter,Minority,7211
+2019,4,Sutter,Non-English Speaking,1430
+2019,4,Sutter,Non-Minority,13107
+2019,4,Sutter,Rural,2905
+2019,4,Yolo,Lives Alone,8325
+2019,4,Yolo,Low Income,4655
+2019,4,Yolo,Minority,12656
+2019,4,Yolo,Non-English Speaking,1970
+2019,4,Yolo,Non-Minority,26398
+2019,4,Yolo,Rural,3110
+2019,4,Yuba,Lives Alone,2605
+2019,4,Yuba,Low Income,1970
+2019,4,Yuba,Minority,454305
+2019,4,Yuba,Non-English Speaking,290
+2019,4,Yuba,Non-Minority,10469
+2019,4,Yuba,Rural,4215
+2019,5,Marin,Lives Alone,19210
+2019,5,Marin,Low Income,5675
+2019,5,Marin,Minority,10447
+2019,5,Marin,Non-English Speaking,505
+2019,5,Marin,Non-Minority,68624
+2019,5,Marin,Rural,5180
+2019,6,San Francisco,Lives Alone,48320
+2019,6,San Francisco,Low Income,33860
+2019,6,San Francisco,Minority,120847
+2019,6,San Francisco,Non-English Speaking,21720
+2019,6,San Francisco,Non-Minority,77808
+2019,6,San Francisco,Rural,0
+2019,7,Contra Costa,Lives Alone,45655
+2019,7,Contra Costa,Low Income,21455
+2019,7,Contra Costa,Minority,102459
+2019,7,Contra Costa,Non-English Speaking,5575
+2019,7,Contra Costa,Non-Minority,163265
+2019,7,Contra Costa,Rural,1769
+2019,8,San Mateo,Lives Alone,31200
+2019,8,San Mateo,Low Income,14435
+2019,8,San Mateo,Minority,82980
+2019,8,San Mateo,Non-English Speaking,6080
+2019,8,San Mateo,Non-Minority,99079
+2019,8,San Mateo,Rural,3580
+2019,9,Alameda,Lives Alone,62755
+2019,9,Alameda,Low Income,37740
+2019,9,Alameda,Minority,185658
+2019,9,Alameda,Non-English Speaking,17715
+2019,9,Alameda,Non-Minority,152496
+2019,9,Alameda,Rural,1320
+2019,10,Santa Clara,Lives Alone,56810
+2019,10,Santa Clara,Low Income,38570
+2019,10,Santa Clara,Minority,201749
+2019,10,Santa Clara,Non-English Speaking,18060
+2019,10,Santa Clara,Non-Minority,190035
+2019,10,Santa Clara,Rural,4347
+2019,11,San Joaquin,Lives Alone,21920
+2019,11,San Joaquin,Low Income,17425
+2019,11,San Joaquin,Minority,64833
+2019,11,San Joaquin,Non-English Speaking,6330
+2019,11,San Joaquin,Non-Minority,72388
+2019,11,San Joaquin,Rural,11455
+2019,12,Alpine,Lives Alone,85
+2019,12,Alpine,Low Income,50
+2019,12,Alpine,Minority,48
+2019,12,Alpine,Non-English Speaking,0
+2019,12,Alpine,Non-Minority,360
+2019,12,Alpine,Rural,276
+2019,12,Amador,Lives Alone,2645
+2019,12,Amador,Low Income,1205
+2019,12,Amador,Minority,1330
+2019,12,Amador,Non-English Speaking,75
+2019,12,Amador,Non-Minority,12304
+2019,12,Amador,Rural,7670
+2019,12,Calaveras,Lives Alone,3510
+2019,12,Calaveras,Low Income,1825
+2019,12,Calaveras,Minority,1882
+2019,12,Calaveras,Non-English Speaking,60
+2019,12,Calaveras,Non-Minority,15356
+2019,12,Calaveras,Rural,11030
+2019,12,Mariposa,Lives Alone,1195
+2019,12,Mariposa,Low Income,945
+2019,12,Mariposa,Minority,706
+2019,12,Mariposa,Non-English Speaking,*
+2019,12,Mariposa,Non-Minority,6084
+2019,12,Mariposa,Rural,5411
+2019,12,Tuolumne,Lives Alone,3895
+2019,12,Tuolumne,Low Income,2000
+2019,12,Tuolumne,Minority,1949
+2019,12,Tuolumne,Non-English Speaking,60
+2019,12,Tuolumne,Non-Minority,16959
+2019,12,Tuolumne,Rural,7537
+2019,13,San Benito,Lives Alone,1460
+2019,13,San Benito,Low Income,1290
+2019,13,San Benito,Minority,5376
+2019,13,San Benito,Non-English Speaking,615
+2019,13,San Benito,Non-Minority,6797
+2019,13,San Benito,Rural,2576
+2019,13,Santa Cruz,Lives Alone,13045
+2019,13,Santa Cruz,Low Income,5820
+2019,13,Santa Cruz,Minority,14189
+2019,13,Santa Cruz,Non-English Speaking,1810
+2019,13,Santa Cruz,Non-Minority,50381
+2019,13,Santa Cruz,Rural,7012
+2019,14,Fresno,Lives Alone,32695
+2019,14,Fresno,Low Income,28020
+2019,14,Fresno,Minority,83616
+2019,14,Fresno,Non-English Speaking,13125
+2019,14,Fresno,Non-Minority,91535
+2019,14,Fresno,Rural,18289
+2019,14,Madera,Lives Alone,4590
+2019,14,Madera,Low Income,4620
+2019,14,Madera,Minority,11511
+2019,14,Madera,Non-English Speaking,2080
+2019,14,Madera,Non-Minority,19398
+2019,14,Madera,Rural,11935
+2019,15,Kings,Lives Alone,3685
+2019,15,Kings,Low Income,3265
+2019,15,Kings,Minority,10669
+2019,15,Kings,Non-English Speaking,1320
+2019,15,Kings,Non-Minority,12227
+2019,15,Kings,Rural,2645
+2019,15,Tulare,Lives Alone,11940
+2019,15,Tulare,Low Income,14345
+2019,15,Tulare,Minority,35588
+2019,15,Tulare,Non-English Speaking,6320
+2019,15,Tulare,Non-Minority,42501
+2019,15,Tulare,Rural,12008
+2019,16,Inyo,Lives Alone,1720
+2019,16,Inyo,Low Income,805
+2019,16,Inyo,Minority,977
+2019,16,Inyo,Non-English Speaking,55
+2019,16,Inyo,Non-Minority,4955
+2019,16,Inyo,Rural,2454
+2019,16,Mono,Lives Alone,740
+2019,16,Mono,Low Income,190
+2019,16,Mono,Minority,363
+2019,16,Mono,Non-English Speaking,160
+2019,16,Mono,Non-Minority,2801
+2019,16,Mono,Rural,1415
+2019,17,San Luis Obispo,Lives Alone,14585
+2019,17,San Luis Obispo,Low Income,6715
+2019,17,San Luis Obispo,Minority,11330
+2019,17,San Luis Obispo,Non-English Speaking,460
+2019,17,San Luis Obispo,Non-Minority,68977
+2019,17,San Luis Obispo,Rural,10669
+2019,17,Santa Barbara,Lives Alone,19570
+2019,17,Santa Barbara,Low Income,8820
+2019,17,Santa Barbara,Minority,28435
+2019,17,Santa Barbara,Non-English Speaking,3045
+2019,17,Santa Barbara,Non-Minority,65484
+2019,17,Santa Barbara,Rural,5447
+2019,18,Ventura,Lives Alone,31035
+2019,18,Ventura,Low Income,16105
+2019,18,Ventura,Minority,63869
+2019,18,Ventura,Non-English Speaking,8650
+2019,18,Ventura,Non-Minority,124779
+2019,18,Ventura,Rural,5252
+2019,19,Los Angeles County,Lives Alone,198960
+2019,19,Los Angeles County,Low Income,180270
+2019,19,Los Angeles County,Minority,791733
+2019,19,Los Angeles County,Non-English Speaking,109810
+2019,19,Los Angeles County,Non-Minority,497536
+2019,19,Los Angeles County,Rural,10719
+2019,20,San Bernardino,Lives Alone,57050
+2019,20,San Bernardino,Low Income,51095
+2019,20,San Bernardino,Minority,191307
+2019,20,San Bernardino,Non-English Speaking,18795
+2019,20,San Bernardino,Non-Minority,182041
+2019,20,San Bernardino,Rural,21182
+2019,21,Riverside,Lives Alone,80370
+2019,21,Riverside,Low Income,59490
+2019,21,Riverside,Minority,192710
+2019,21,Riverside,Non-English Speaking,21120
+2019,21,Riverside,Non-Minority,303523
+2019,21,Riverside,Rural,21442
+2019,22,Orange,Lives Alone,107165
+2019,22,Orange,Low Income,68900
+2019,22,Orange,Minority,272897
+2019,22,Orange,Non-English Speaking,31895
+2019,22,Orange,Non-Minority,401835
+2019,22,Orange,Rural,827
+2019,23,San Diego,Lives Alone,119505
+2019,23,San Diego,Low Income,76000
+2019,23,San Diego,Minority,248641
+2019,23,San Diego,Non-English Speaking,26070
+2019,23,San Diego,Non-Minority,434007
+2019,23,San Diego,Rural,22757
+2019,24,Imperial,Lives Alone,5420
+2019,24,Imperial,Low Income,7130
+2019,24,Imperial,Minority,27263
+2019,24,Imperial,Non-English Speaking,8085
+2019,24,Imperial,Non-Minority,6766
+2019,24,Imperial,Rural,4789
+2019,25,Los Angeles City,Lives Alone,146895
+2019,25,Los Angeles City,Low Income,139920
+2019,25,Los Angeles City,Minority,454305
+2019,25,Los Angeles City,Non-English Speaking,68100
+2019,25,Los Angeles City,Non-Minority,304964
+2019,25,Los Angeles City,Rural,723
+2019,26,Lake,Lives Alone,5070
+2019,26,Lake,Low Income,3325
+2019,26,Lake,Minority,3091
+2019,26,Lake,Non-English Speaking,135
+2019,26,Lake,Non-Minority,16806
+2019,26,Lake,Rural,6066
+2019,26,Mendocino,Lives Alone,6215
+2019,26,Mendocino,Low Income,3305
+2019,26,Mendocino,Minority,3635
+2019,26,Mendocino,Non-English Speaking,270
+2019,26,Mendocino,Non-Minority,22099
+2019,26,Mendocino,Rural,11133
+2019,27,Sonoma,Lives Alone,29560
+2019,27,Sonoma,Low Income,11570
+2019,27,Sonoma,Minority,22416
+2019,27,Sonoma,Non-English Speaking,1740
+2019,27,Sonoma,Non-Minority,115628
+2019,27,Sonoma,Rural,17953
+2019,28,Napa,Lives Alone,7535
+2019,28,Napa,Low Income,3445
+2019,28,Napa,Minority,8533
+2019,28,Napa,Non-English Speaking,745
+2019,28,Napa,Non-Minority,27100
+2019,28,Napa,Rural,5223
+2019,28,Solano,Lives Alone,16115
+2019,28,Solano,Low Income,8570
+2019,28,Solano,Minority,46755
+2019,28,Solano,Non-English Speaking,1905
+2019,28,Solano,Non-Minority,52560
+2019,28,Solano,Rural,3719
+2019,29,El Dorado,Lives Alone,8760
+2019,29,El Dorado,Low Income,4580
+2019,29,El Dorado,Minority,6595
+2019,29,El Dorado,Non-English Speaking,530
+2019,29,El Dorado,Non-Minority,49375
+2019,29,El Dorado,Rural,16600
+2019,30,Stanislaus,Lives Alone,17550
+2019,30,Stanislaus,Low Income,14345
+2019,30,Stanislaus,Minority,36347
+2019,30,Stanislaus,Non-English Speaking,5490
+2019,30,Stanislaus,Non-Minority,66180
+2019,30,Stanislaus,Rural,8100
+2019,31,Merced,Lives Alone,7215
+2019,31,Merced,Low Income,7225
+2019,31,Merced,Minority,21992
+2019,31,Merced,Non-English Speaking,4265
+2019,31,Merced,Non-Minority,22794
+2019,31,Merced,Rural,5905
+2019,32,Monterey,Lives Alone,14405
+2019,32,Monterey,Low Income,9620
+2019,32,Monterey,Minority,36640
+2019,32,Monterey,Non-English Speaking,6115
+2019,32,Monterey,Non-Minority,48086
+2019,32,Monterey,Rural,10445
+2019,33,Kern,Lives Alone,24670
+2019,33,Kern,Low Income,21185
+2019,33,Kern,Minority,59469
+2019,33,Kern,Non-English Speaking,9200
+2019,33,Kern,Non-Minority,87328
+2019,33,Kern,Rural,17295
+2020,1,Del Norte,Lives Alone,1690
+2020,1,Del Norte,Low Income,1230
+2020,1,Del Norte,Minority,1097
+2020,1,Del Norte,Non-English Speaking,35
+2020,1,Del Norte,Non-Minority,6027
+2020,1,Del Norte,Rural,2523
+2020,1,Humboldt,Lives Alone,8130
+2020,1,Humboldt,Low Income,4095
+2020,1,Humboldt,Minority,4305
+2020,1,Humboldt,Non-English Speaking,260
+2020,1,Humboldt,Non-Minority,31775
+2020,1,Humboldt,Rural,9202
+2020,2,Lassen,Lives Alone,1635
+2020,2,Lassen,Low Income,735
+2020,2,Lassen,Minority,994
+2020,2,Lassen,Non-English Speaking,*
+2020,2,Lassen,Non-Minority,6474
+2020,2,Lassen,Rural,3634
+2020,2,Modoc,Lives Alone,720
+2020,2,Modoc,Low Income,585
+2020,2,Modoc,Minority,372
+2020,2,Modoc,Non-English Speaking,15
+2020,2,Modoc,Non-Minority,2969
+2020,2,Modoc,Rural,2075
+2020,2,Shasta,Lives Alone,11345
+2020,2,Shasta,Low Income,6195
+2020,2,Shasta,Minority,5375
+2020,2,Shasta,Non-English Speaking,155
+2020,2,Shasta,Non-Minority,44932
+2020,2,Shasta,Rural,14975
+2020,2,Siskiyou,Lives Alone,3620
+2020,2,Siskiyou,Low Income,2235
+2020,2,Siskiyou,Minority,1946
+2020,2,Siskiyou,Non-English Speaking,105
+2020,2,Siskiyou,Non-Minority,13521
+2020,2,Siskiyou,Rural,8733
+2020,2,Trinity,Lives Alone,935
+2020,2,Trinity,Low Income,860
+2020,2,Trinity,Minority,601
+2020,2,Trinity,Non-English Speaking,*
+2020,2,Trinity,Non-Minority,4754
+2020,2,Trinity,Rural,4065
+2020,3,Butte,Lives Alone,13225
+2020,3,Butte,Low Income,7775
+2020,3,Butte,Minority,8067
+2020,3,Butte,Non-English Speaking,565
+2020,3,Butte,Non-Minority,49840
+2020,3,Butte,Rural,10927
+2020,3,Colusa,Lives Alone,935
+2020,3,Colusa,Low Income,500
+2020,3,Colusa,Minority,1916
+2020,3,Colusa,Non-English Speaking,470
+2020,3,Colusa,Non-Minority,3090
+2020,3,Colusa,Rural,1435
+2020,3,Glenn,Lives Alone,1440
+2020,3,Glenn,Low Income,1150
+2020,3,Glenn,Minority,1712
+2020,3,Glenn,Non-English Speaking,455
+2020,3,Glenn,Non-Minority,4996
+2020,3,Glenn,Rural,2329
+2020,3,Plumas,Lives Alone,1770
+2020,3,Plumas,Low Income,855
+2020,3,Plumas,Minority,640
+2020,3,Plumas,Non-English Speaking,15
+2020,3,Plumas,Non-Minority,7182
+2020,3,Plumas,Rural,4931
+2020,3,Tehama,Lives Alone,3250
+2020,3,Tehama,Low Income,2530
+2020,3,Tehama,Minority,2709
+2020,3,Tehama,Non-English Speaking,275
+2020,3,Tehama,Non-Minority,14489
+2020,3,Tehama,Rural,8364
+2020,4,Nevada,Lives Alone,7295
+2020,4,Nevada,Low Income,3800
+2020,4,Nevada,Minority,2774
+2020,4,Nevada,Non-English Speaking,200
+2020,4,Nevada,Non-Minority,34557
+2020,4,Nevada,Rural,11707
+2020,4,Placer,Lives Alone,19830
+2020,4,Placer,Low Income,9390
+2020,4,Placer,Minority,18294
+2020,4,Placer,Non-English Speaking,730
+2020,4,Placer,Non-Minority,94743
+2020,4,Placer,Rural,12428
+2020,4,Sacramento,Lives Alone,65130
+2020,4,Sacramento,Low Income,41775
+2020,4,Sacramento,Minority,123713
+2020,4,Sacramento,Non-English Speaking,12780
+2020,4,Sacramento,Non-Minority,202788
+2020,4,Sacramento,Rural,6251
+2020,4,Sierra,Lives Alone,265
+2020,4,Sierra,Low Income,85
+2020,4,Sierra,Minority,113
+2020,4,Sierra,Non-English Speaking,0
+2020,4,Sierra,Non-Minority,1240
+2020,4,Sierra,Rural,1020
+2020,4,Sutter,Lives Alone,4055
+2020,4,Sutter,Low Income,3020
+2020,4,Sutter,Minority,7833
+2020,4,Sutter,Non-English Speaking,1580
+2020,4,Sutter,Non-Minority,13508
+2020,4,Sutter,Rural,2905
+2020,4,Yolo,Lives Alone,8250
+2020,4,Yolo,Low Income,4610
+2020,4,Yolo,Minority,13949
+2020,4,Yolo,Non-English Speaking,2020
+2020,4,Yolo,Non-Minority,27802
+2020,4,Yolo,Rural,3110
+2020,4,Yuba,Lives Alone,2715
+2020,4,Yuba,Low Income,1945
+2020,4,Yuba,Minority,4067
+2020,4,Yuba,Non-English Speaking,225
+2020,4,Yuba,Non-Minority,10914
+2020,4,Yuba,Rural,4215
+2020,5,Marin,Lives Alone,19845
+2020,5,Marin,Low Income,5795
+2020,5,Marin,Minority,11642
+2020,5,Marin,Non-English Speaking,405
+2020,5,Marin,Non-Minority,72640
+2020,5,Marin,Rural,5180
+2020,6,San Francisco,Lives Alone,49055
+2020,6,San Francisco,Low Income,33885
+2020,6,San Francisco,Minority,123260
+2020,6,San Francisco,Non-English Speaking,21980
+2020,6,San Francisco,Non-Minority,85412
+2020,6,San Francisco,Rural,0
+2020,7,Contra Costa,Lives Alone,46410
+2020,7,Contra Costa,Low Income,21030
+2020,7,Contra Costa,Minority,110072
+2020,7,Contra Costa,Non-English Speaking,6265
+2020,7,Contra Costa,Non-Minority,178725
+2020,7,Contra Costa,Rural,1769
+2020,8,San Mateo,Lives Alone,31550
+2020,8,San Mateo,Low Income,14645
+2020,8,San Mateo,Minority,88639
+2020,8,San Mateo,Non-English Speaking,5955
+2020,8,San Mateo,Non-Minority,106809
+2020,8,San Mateo,Rural,3580
+2020,9,Alameda,Lives Alone,63350
+2020,9,Alameda,Low Income,38480
+2020,9,Alameda,Minority,198375
+2020,9,Alameda,Non-English Speaking,18085
+2020,9,Alameda,Non-Minority,168355
+2020,9,Alameda,Rural,1320
+2020,10,Santa Clara,Lives Alone,58075
+2020,10,Santa Clara,Low Income,39065
+2020,10,Santa Clara,Minority,217732
+2020,10,Santa Clara,Non-English Speaking,18050
+2020,10,Santa Clara,Non-Minority,211742
+2020,10,Santa Clara,Rural,4347
+2020,11,San Joaquin,Lives Alone,22960
+2020,11,San Joaquin,Low Income,18565
+2020,11,San Joaquin,Minority,72334
+2020,11,San Joaquin,Non-English Speaking,6450
+2020,11,San Joaquin,Non-Minority,77090
+2020,11,San Joaquin,Rural,11455
+2020,12,Alpine,Lives Alone,75
+2020,12,Alpine,Low Income,50
+2020,12,Alpine,Minority,73
+2020,12,Alpine,Non-English Speaking,0
+2020,12,Alpine,Non-Minority,360
+2020,12,Alpine,Rural,276
+2020,12,Amador,Lives Alone,2860
+2020,12,Amador,Low Income,1310
+2020,12,Amador,Minority,1539
+2020,12,Amador,Non-English Speaking,80
+2020,12,Amador,Non-Minority,12898
+2020,12,Amador,Rural,7670
+2020,12,Calaveras,Lives Alone,3425
+2020,12,Calaveras,Low Income,1770
+2020,12,Calaveras,Minority,2138
+2020,12,Calaveras,Non-English Speaking,45
+2020,12,Calaveras,Non-Minority,16090
+2020,12,Calaveras,Rural,11030
+2020,12,Mariposa,Lives Alone,1285
+2020,12,Mariposa,Low Income,970
+2020,12,Mariposa,Minority,814
+2020,12,Mariposa,Non-English Speaking,*
+2020,12,Mariposa,Non-Minority,6400
+2020,12,Mariposa,Rural,5411
+2020,12,Tuolumne,Lives Alone,4025
+2020,12,Tuolumne,Low Income,2235
+2020,12,Tuolumne,Minority,1957
+2020,12,Tuolumne,Non-English Speaking,60
+2020,12,Tuolumne,Non-Minority,17778
+2020,12,Tuolumne,Rural,7537
+2020,13,San Benito,Lives Alone,1365
+2020,13,San Benito,Low Income,1440
+2020,13,San Benito,Minority,5689
+2020,13,San Benito,Non-English Speaking,720
+2020,13,San Benito,Non-Minority,7297
+2020,13,San Benito,Rural,2576
+2020,13,Santa Cruz,Lives Alone,13370
+2020,13,Santa Cruz,Low Income,6315
+2020,13,Santa Cruz,Minority,15912
+2020,13,Santa Cruz,Non-English Speaking,1800
+2020,13,Santa Cruz,Non-Minority,54231
+2020,13,Santa Cruz,Rural,7012
+2020,14,Fresno,Lives Alone,33770
+2020,14,Fresno,Low Income,29520
+2020,14,Fresno,Minority,91147
+2020,14,Fresno,Non-English Speaking,13850
+2020,14,Fresno,Non-Minority,95112
+2020,14,Fresno,Rural,18289
+2020,14,Madera,Lives Alone,4905
+2020,14,Madera,Low Income,4865
+2020,14,Madera,Minority,12585
+2020,14,Madera,Non-English Speaking,2065
+2020,14,Madera,Non-Minority,20146
+2020,14,Madera,Rural,11935
+2020,15,Kings,Lives Alone,3970
+2020,15,Kings,Low Income,3410
+2020,15,Kings,Minority,11672
+2020,15,Kings,Non-English Speaking,1595
+2020,15,Kings,Non-Minority,12184
+2020,15,Kings,Rural,2645
+2020,15,Tulare,Lives Alone,12260
+2020,15,Tulare,Low Income,15130
+2020,15,Tulare,Minority,39555
+2020,15,Tulare,Non-English Speaking,6735
+2020,15,Tulare,Non-Minority,43544
+2020,15,Tulare,Rural,12008
+2020,16,Inyo,Lives Alone,1655
+2020,16,Inyo,Low Income,740
+2020,16,Inyo,Minority,1191
+2020,16,Inyo,Non-English Speaking,35
+2020,16,Inyo,Non-Minority,5287
+2020,16,Inyo,Rural,2454
+2020,16,Mono,Lives Alone,725
+2020,16,Mono,Low Income,180
+2020,16,Mono,Minority,459
+2020,16,Mono,Non-English Speaking,90
+2020,16,Mono,Non-Minority,3144
+2020,16,Mono,Rural,1415
+2020,17,San Luis Obispo,Lives Alone,15210
+2020,17,San Luis Obispo,Low Income,7020
+2020,17,San Luis Obispo,Minority,13375
+2020,17,San Luis Obispo,Non-English Speaking,525
+2020,17,San Luis Obispo,Non-Minority,72314
+2020,17,San Luis Obispo,Rural,10669
+2020,17,Santa Barbara,Lives Alone,19815
+2020,17,Santa Barbara,Low Income,9530
+2020,17,Santa Barbara,Minority,31263
+2020,17,Santa Barbara,Non-English Speaking,3020
+2020,17,Santa Barbara,Non-Minority,67924
+2020,17,Santa Barbara,Rural,5447
+2020,18,Ventura,Lives Alone,31480
+2020,18,Ventura,Low Income,16430
+2020,18,Ventura,Minority,69825
+2020,18,Ventura,Non-English Speaking,8650
+2020,18,Ventura,Non-Minority,134179
+2020,18,Ventura,Rural,5252
+2020,19,Los Angeles County,Lives Alone,203350
+2020,19,Los Angeles County,Low Income,187315
+2020,19,Los Angeles County,Minority,856118
+2020,19,Los Angeles County,Non-English Speaking,110225
+2020,19,Los Angeles County,Non-Minority,534807
+2020,19,Los Angeles County,Rural,10719
+2020,20,San Bernardino,Lives Alone,58260
+2020,20,San Bernardino,Low Income,52450
+2020,20,San Bernardino,Minority,204880
+2020,20,San Bernardino,Non-English Speaking,18790
+2020,20,San Bernardino,Non-Minority,198964
+2020,20,San Bernardino,Rural,21182
+2020,21,Riverside,Lives Alone,81780
+2020,21,Riverside,Low Income,62195
+2020,21,Riverside,Minority,214947
+2020,21,Riverside,Non-English Speaking,21950
+2020,21,Riverside,Non-Minority,327434
+2020,21,Riverside,Rural,21442
+2020,22,Orange,Lives Alone,108570
+2020,22,Orange,Low Income,70900
+2020,22,Orange,Minority,293537
+2020,22,Orange,Non-English Speaking,32240
+2020,22,Orange,Non-Minority,431304
+2020,22,Orange,Rural,827
+2020,23,San Diego,Lives Alone,122370
+2020,23,San Diego,Low Income,77970
+2020,23,San Diego,Minority,268984
+2020,23,San Diego,Non-English Speaking,26410
+2020,23,San Diego,Non-Minority,462726
+2020,23,San Diego,Rural,22757
+2020,24,Imperial,Lives Alone,5435
+2020,24,Imperial,Low Income,7635
+2020,24,Imperial,Minority,28468
+2020,24,Imperial,Non-English Speaking,7845
+2020,24,Imperial,Non-Minority,8285
+2020,24,Imperial,Rural,4789
+2020,25,Los Angeles City,Lives Alone,151125
+2020,25,Los Angeles City,Low Income,141355
+2020,25,Los Angeles City,Minority,491187
+2020,25,Los Angeles City,Non-English Speaking,69385
+2020,25,Los Angeles City,Non-Minority,327785
+2020,25,Los Angeles City,Rural,723
+2020,26,Lake,Lives Alone,5195
+2020,26,Lake,Low Income,3360
+2020,26,Lake,Minority,2981
+2020,26,Lake,Non-English Speaking,110
+2020,26,Lake,Non-Minority,17449
+2020,26,Lake,Rural,6066
+2020,26,Mendocino,Lives Alone,6685
+2020,26,Mendocino,Low Income,3520
+2020,26,Mendocino,Minority,3917
+2020,26,Mendocino,Non-English Speaking,275
+2020,26,Mendocino,Non-Minority,22861
+2020,26,Mendocino,Rural,11133
+2020,27,Sonoma,Lives Alone,30715
+2020,27,Sonoma,Low Income,12390
+2020,27,Sonoma,Minority,25548
+2020,27,Sonoma,Non-English Speaking,1955
+2020,27,Sonoma,Non-Minority,123689
+2020,27,Sonoma,Rural,17953
+2020,28,Napa,Lives Alone,7980
+2020,28,Napa,Low Income,3400
+2020,28,Napa,Minority,9477
+2020,28,Napa,Non-English Speaking,780
+2020,28,Napa,Non-Minority,28528
+2020,28,Napa,Rural,5223
+2020,28,Solano,Lives Alone,16355
+2020,28,Solano,Low Income,9055
+2020,28,Solano,Minority,50783
+2020,28,Solano,Non-English Speaking,2140
+2020,28,Solano,Non-Minority,56416
+2020,28,Solano,Rural,3719
+2020,29,El Dorado,Lives Alone,8930
+2020,29,El Dorado,Low Income,4880
+2020,29,El Dorado,Minority,7338
+2020,29,El Dorado,Non-English Speaking,605
+2020,29,El Dorado,Non-Minority,51790
+2020,29,El Dorado,Rural,16600
+2020,30,Stanislaus,Lives Alone,18175
+2020,30,Stanislaus,Low Income,15040
+2020,30,Stanislaus,Minority,39670
+2020,30,Stanislaus,Non-English Speaking,5375
+2020,30,Stanislaus,Non-Minority,69557
+2020,30,Stanislaus,Rural,8100
+2020,31,Merced,Lives Alone,7365
+2020,31,Merced,Low Income,7130
+2020,31,Merced,Minority,23755
+2020,31,Merced,Non-English Speaking,4325
+2020,31,Merced,Non-Minority,23884
+2020,31,Merced,Rural,5905
+2020,32,Monterey,Lives Alone,15100
+2020,32,Monterey,Low Income,9885
+2020,32,Monterey,Minority,40898
+2020,32,Monterey,Non-English Speaking,6355
+2020,32,Monterey,Non-Minority,50653
+2020,32,Monterey,Rural,10445
+2020,33,Kern,Lives Alone,25720
+2020,33,Kern,Low Income,22875
+2020,33,Kern,Minority,65923
+2020,33,Kern,Non-English Speaking,9320
+2020,33,Kern,Non-Minority,90602
+2020,33,Kern,Rural,17295
